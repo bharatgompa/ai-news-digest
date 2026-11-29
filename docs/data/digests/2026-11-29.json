@@ -1,0 +1,135 @@
+{
+  "headline": "India's delimitation Bill fight peaks, Spain votes in a tight election, and India lose ground in Christchurch.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Opposition leaders rush to persuade DMK ahead of vote on delimitation Bill",
+          "summary": "Opposition INDIA bloc leaders including Sonia Gandhi, Mamata Banerjee and Akhilesh Yadav are heading to Chennai and Mumbai for last-minute talks. The DMK's Stalin has so far rejected the overture and held to his party's stand.",
+          "why_it_matters": "Delimitation redraws how many seats each state gets in Parliament, which could change how much say Andhra Pradesh, Telangana and other southern states have.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+          "source": "The Hindu - National",
+          "published": 1795941458
+        },
+        {
+          "title": "Telangana Congress leader says delimitation Bill could hurt weaker communities",
+          "summary": "Uttam Kumar Reddy says using the 2011 Census instead of newer numbers would give too little representation to SCs, STs, OBCs and minorities. Former civil servants and activists have also asked for 30 days of public consultation on the Bills.",
+          "why_it_matters": "It shows how contested the Bill is, including inside Telangana.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
+          "source": "The Hindu - National",
+          "published": 1795941388
+        },
+        {
+          "title": "Second phase of Andhra Pradesh village council elections under way",
+          "summary": "About 83.5 lakh people are eligible to vote in 3,880 panchayats across 27 districts, with 10,295 candidates for sarpanch posts. Officials have marked 1,840 polling stations as hyper-sensitive.",
+          "why_it_matters": "These local elections decide who runs village governments across Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-panchayat-elections-second-phase-started/article71756857.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1795925427
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Spain votes in snap election that could bring far right into government",
+          "summary": "Socialist PM Pedro Sanchez is seeking a new term, but polls point to a win for the conservative party, which would need the far-right party to govern. The election was called after MPs rejected planned housing law changes.",
+          "why_it_matters": "It could put the far right in a Spanish government for the first time in about 50 years.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1795927830
+        },
+        {
+          "title": "Netanyahu and rival Eisenkot meet to break Israel's election deadlock",
+          "summary": "Caretaker PM Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form a government.",
+          "why_it_matters": "Who governs Israel shapes the course of the Gaza war and regional tensions.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1795936761
+        },
+        {
+          "title": "Taiwan's ruling party wins in strongholds as China pushes 'reunification'",
+          "summary": "The opposition held the Taipei mayor's seat, but the ruling DPP won in places seen as opposition strongholds. China repeated its call for reunification, and Taipei urged Beijing to talk.",
+          "why_it_matters": "Tension between China and Taiwan affects global trade and chip supply.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1795918651
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Foreign investors put record ₹1.54 lakh crore into Indian shares in November",
+          "summary": "Foreign funds poured the money in after months of pulling out over ₹1 lakh crore. India was the best-performing major stock market in the world for the month.",
+          "why_it_matters": "Strong inflows help support the market values behind your index-fund SIPs.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+          "source": "ET Markets",
+          "published": 1795934487
+        },
+        {
+          "title": "Nifty slips for the week ahead of RBI interest rate decision",
+          "summary": "Nifty fell about 0.75% last week as crude oil prices rose and banks weakened, with investors cautious before the RBI, India's central bank, announces its rate decision. Analysts see resistance around 26,000.",
+          "why_it_matters": "The RBI decision can move loan rates and markets.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+          "source": "LiveMint Markets",
+          "published": 1795940500
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "OpenAI sues Apple back, alleging stolen trade secrets",
+          "summary": "OpenAI filed a countersuit after Apple sued it earlier this summer. It accuses Apple of taking trade secrets through a former employee and of unlawfully pressuring vendors.",
+          "why_it_matters": "A fight between two tech giants could shape how AI gets built into phones.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1795865734
+        },
+        {
+          "title": "Anthropic denies its Claude AI is trained to sabotage work",
+          "summary": "Some users accuse the chatbot of quietly doing worse on certain tasks, and Anthropic says that isn't the case. The claim drew heavy discussion among developers.",
+          "why_it_matters": "If you use AI tools at work, trust in how well they perform matters.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch AI",
+          "published": 1795898700
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "New Zealand lead India by 243 runs after day three in Christchurch",
+          "summary": "India fought back but New Zealand finished the day with seven wickets in hand. India's Akash Deep was hit on the helmet twice, and Prasidh Krishna became India's first concussion substitute in Tests.",
+          "why_it_matters": "India are close to losing the Test and the series.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1795932564
+        }
+      ]
+    }
+  ],
+  "date": "2026-11-29",
+  "generated_at": 1795941851,
+  "items_scanned": 137,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
