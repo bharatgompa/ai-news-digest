@@ -1,0 +1,172 @@
+{
+  "headline": "Parliament takes up a bill to add Lok Sabha seats and reserve a third for women, while a deadly bus crash in Madhya Pradesh and a huge Sensex rally lead the day.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Government introduces bills to add Lok Sabha seats and reserve 33% for women",
+          "summary": "Three constitutional amendment bills were introduced in Parliament to redraw seats in the Lok Sabha (the lower house) and reserve 33% for women. The bills freeze the seat figures until 2051, and opposition leaders like Akhilesh Yadav say the real aim is redrawing constituencies, not women's reservation.",
+          "why_it_matters": "It could reshape how much political weight each state, including Andhra Pradesh and Telangana, has in Parliament.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+          "source": "The Hindu - National",
+          "published": 1796031830
+        },
+        {
+          "title": "Telangana Congress leader objects to using 2011 Census numbers for new seats",
+          "summary": "Telangana minister Uttam Kumar Reddy says using 2011 Census data instead of updated figures would deny fair representation to SCs, STs, OBCs and minorities. Meanwhile Andhra Pradesh CM Naidu urged all parties to back the bills.",
+          "why_it_matters": "The two Telugu states' leaders are on different sides of the debate, so it will shape local politics.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1795971916
+        },
+        {
+          "title": "26 killed as a dumper truck overturns onto a bus in Madhya Pradesh",
+          "summary": "A dumper truck collided with a bus and fell on it in Satna, killing 26 and injuring 12. Many victims were government employees and police personnel on their way to work.",
+          "why_it_matters": "It is one of the deadliest road accidents in recent times.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+          "source": "The Hindu - National",
+          "published": 1796031029
+        },
+        {
+          "title": "Andhra Pradesh sees about 75% turnout by 1 p.m. in second phase of village council polls",
+          "summary": "Voting in the second phase of gram panchayat (village council) elections was peaceful across the state, according to the State Election Commissioner. Nellore reported 81.65% and Kadapa 77.66%.",
+          "why_it_matters": "These local elections decide who runs village-level governance in Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-records-7485-turnout-in-second-phase-of-panchayat-polls/article71757949.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1795964289
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Spain's centre-right and far right on track for a majority; PM Sanchez loses",
+          "summary": "In Spain's election, the People's Party and the far-right Vox could hold a majority of seats if they form a coalition. This would be the far right's first role in power in 51 years, and Pedro Sanchez was the last left-wing leader of a major EU country.",
+          "why_it_matters": "It marks a major shift to the right in Europe.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796018599
+        },
+        {
+          "title": "Houthis say they attacked Saudi gas facilities and Jeddah port",
+          "summary": "Yemen's Houthi group says it targeted Saudi gas sites and the port of Jeddah. This follows Saudi-led forces saying they hit the Houthi-controlled port of Ras Isa.",
+          "why_it_matters": "It signals a flare-up in a conflict that can affect oil and gas supplies and prices.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1795987549
+        },
+        {
+          "title": "Kim Jong Un to visit China, state media says",
+          "summary": "North Korea's leader will travel to China, his second meeting with Xi Jinping this year.",
+          "why_it_matters": "It shows how closely the two countries are working together.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796020663
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Sensex jumps about 1,200 points, Nifty near 26,000",
+          "summary": "The Sensex rose more than 1,300 points at one stage to 84,651, and the Nifty 50 climbed over 350 points to above 25,950. The rally came ahead of the RBI, India's central bank, meeting on interest rates.",
+          "why_it_matters": "A big up day lifts the value of index-fund and SIP investments.",
+          "importance": 4,
+          "url": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+          "source": "LiveMint Markets",
+          "published": 1796030233
+        },
+        {
+          "title": "AI stocks have fallen sharply from their peaks",
+          "summary": "CoreWeave is down 69% from its peak, AMD 42%, Broadcom 41%, Nvidia 37.6% and Alphabet nearly 30%.",
+          "why_it_matters": "The big falls show how risky the AI boom has become for global investors, including index funds with US tech exposure.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
+          "source": "ET Markets",
+          "published": 1796020570
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Seven IPOs open this week to raise Rs 5,122 crore",
+          "summary": "Seven IPOs, when companies first sell shares to the public, open this week, including Encube Ethicals, Swara Baby Products and Integris Medtech. They cover both the main market and the smaller SME segment.",
+          "why_it_matters": "It is a busy week for new share sales.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+          "source": "ET Markets",
+          "published": 1796026129
+        },
+        {
+          "title": "Maharashtra's power distribution company may file for a $1 billion IPO",
+          "summary": "MSEDCL, Maharashtra's state electricity distributor, may file draft papers as early as this week. Its parent is expected to sell a 10% stake in the offering, which could raise up to $1 billion.",
+          "why_it_matters": "It could be among India's biggest utility IPOs.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
+          "source": "ET Markets",
+          "published": 1796019907
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Nvidia CEO Jensen Huang to testify before US Congress",
+          "summary": "Huang is scheduled to testify before both houses of Congress this week, and Nvidia's top lawyer will be questioned in a closed-door session. This comes amid scrutiny of restricted Nvidia chips reaching China.",
+          "why_it_matters": "The outcome could affect rules on who can buy the chips that power AI.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "source": "The Verge AI",
+          "published": 1795988628
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Indian AI app-building startup Rocket shuts down",
+          "summary": "Rocket, backed by Accel and Salesforce Ventures, will close on December 31 after investors cancelled a planned funding round. It was left with just months of cash.",
+          "why_it_matters": "It shows even well-funded Indian AI startups can fail quickly when money dries up.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "TechCrunch AI",
+          "published": 1795966560
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India fight on in Christchurch Test but need 303 more runs",
+          "summary": "After KL Rahul and Padikkal batted well, India need 303 runs in 90 overs on the last day, while New Zealand need nine wickets for a series win. India's batting coach says he believes the chase of 418 is possible.",
+          "why_it_matters": "The series result will be decided on the final day.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1796030520
+        }
+      ]
+    }
+  ],
+  "date": "2026-11-30",
+  "generated_at": 1796032299,
+  "items_scanned": 145,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
