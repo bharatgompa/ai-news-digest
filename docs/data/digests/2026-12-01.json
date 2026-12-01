@@ -1,0 +1,198 @@
+{
+  "headline": "India's Lok Sabha passes the delimitation-linked Bill, Anthropic delays its next AI model and calls for laws to slow AI, and the RBI is expected to hike rates Friday.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Lok Sabha passes Bills to expand Parliament, linked to seat redistribution",
+          "summary": "The Lok Sabha, the lower house of Parliament, passed the Modi government's Constitution Amendment and delimitation-linked Bills. They now go to the upper house, the Rajya Sabha, for approval.",
+          "why_it_matters": "Redrawing seats decides how much say each state has in Parliament, and the South, including Telangana and Andhra Pradesh, worries about losing out.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796132154
+        },
+        {
+          "title": "Telangana may lose out after delimitation Bill passes",
+          "summary": "The Hindu reports Telangana could end up a loser after the Bill's passage. An Andhra Pradesh assurance would have taken the total number of seats past 225.",
+          "why_it_matters": "It affects how much weight Telangana and Andhra Pradesh carry in national politics.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
+          "source": "The Hindu - National",
+          "published": 1796144985
+        },
+        {
+          "title": "Telangana to unveil a five-year policy for global company offices",
+          "summary": "The policy targets ₹30,000 crore of investment and over 2 lakh jobs. It aims to take these offices, called GCCs, beyond Hyderabad to other places in the state.",
+          "why_it_matters": "It could mean more tech jobs in Telangana, including outside Hyderabad.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-set-to-unveil-new-five-year-gcc-policy/article71765394.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796141793
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Russia hits key Ukrainian bridge in big daytime missile attack",
+          "summary": "Five people were killed and more than 50 injured in Kyiv as Moscow fired ballistic and cruise missiles. A key bridge was struck.",
+          "why_it_matters": "The war is still hitting cities hard, with no sign of easing.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796140681
+        },
+        {
+          "title": "Nvidia chief Jensen Huang questioned by US Congress over alleged Chinese spy",
+          "summary": "Huang told lawmakers he did not believe he gave sensitive information to a woman alleged to be a Chinese spy. He also defended selling AI chips to China and denied breaking export rules.",
+          "why_it_matters": "It shows how tense US-China competition over AI chips has become for the world's most valuable chip firm.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796144447
+        },
+        {
+          "title": "Israeli extremists set fire to West Bank churches",
+          "summary": "Two churches were damaged, one heavily, with graffiti reading \"holy war\". A US envoy condemned the attacks as \"disgusting acts\".",
+          "why_it_matters": "It adds to tensions in the region even among Israel's close allies.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796132787
+        },
+        {
+          "title": "Israel opposition leaders Eisenkot and Bennett join forces to oust Netanyahu",
+          "summary": "Party leader Eisenkot says he wants to move quickly to present a new government to the Knesset, Israel's parliament, for approval.",
+          "why_it_matters": "It could end Netanyahu's time as Israel's leader.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1796144049
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Rupee slips to 92.50 as RBI tells oil firms to buy dollars in the market",
+          "summary": "The rupee fell 0.2% after the RBI directed state oil companies to buy half their dollars in the market. Investors expect the RBI to raise interest rates on Friday.",
+          "why_it_matters": "A rate hike would make loans, including EMIs, costlier.",
+          "importance": 5,
+          "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html",
+          "source": "LiveMint Markets",
+          "published": 1796127374
+        },
+        {
+          "title": "EPFO board approves easier provident fund withdrawals",
+          "summary": "Retirees could withdraw their savings in instalments. The balance that must stay after partial withdrawals drops from 25% to 10%, and the wait for final settlement after job loss drops from 12 months to two.",
+          "why_it_matters": "It gives you easier access to your PF money if you lose your job.",
+          "importance": 4,
+          "url": "https://www.livemint.com/money/personal-finance/employees-provident-fund-withdrawal-changes-what-happened-at-central-board-of-trustees-meeting-swp-for-retirees-11796131023434.html",
+          "source": "LiveMint Money",
+          "published": 1796134077
+        },
+        {
+          "title": "Nifty plunged nearly 3% in the last minutes of trading before recovering",
+          "summary": "Nifty dropped 2.98% to 25,370 after 3:20pm on expiry day, then recovered to close at 25,893.",
+          "why_it_matters": "It shows how jumpy markets can be on expiry days.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/niftys-expiry-day-swings-deliver-sixfold-gains-to-put-buyers-11796129567094.html",
+          "source": "LiveMint Markets",
+          "published": 1796133115
+        },
+        {
+          "title": "Bank unions call nationwide strike on December 3 over IDBI Bank sale",
+          "summary": "The unions oppose the proposed sale of IDBI Bank to Fairfax. Bank of Baroda has warned of possible disruption.",
+          "why_it_matters": "Branch services may be hit that day, though UPI and ATMs should keep working.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/bank-strike-on-dec-3-over-idbi-sale-will-sbi-hdfc-bank-and-icici-bank-services-be-affected-what-customers-should-know-11796131368779.html",
+          "source": "LiveMint Money",
+          "published": 1796133477
+        },
+        {
+          "title": "Singapore Airlines to put up to $936 million into Air India",
+          "summary": "It will do so to keep its stake as Air India raises up to 300 billion rupees in equity after a record annual loss.",
+          "why_it_matters": "It shows how much fresh money India's biggest airline needs.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
+          "source": "ET Markets",
+          "published": 1796137731
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Anthropic delays its next AI model and calls for laws to slow the frontier",
+          "summary": "Anthropic has delayed training its next model by six weeks to improve security and safety. Its CEO Dario Amodei wants laws to slow cutting-edge AI, though critics doubt the company's motives.",
+          "why_it_matters": "A leading AI lab asking to slow down is a big shift in the AI race.",
+          "importance": 5,
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch AI",
+          "published": 1796054385
+        },
+        {
+          "title": "Anthropic finds a theoretical way to crack some internet encryption, but it is not practical",
+          "summary": "The method would need quantum computers that don't exist yet. Cloudflare says encrypted data and connections remain safe.",
+          "why_it_matters": "Your online banking and data stay safe for now.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-it-found-theoretical-way-to-crack-encryption-that-protects-internet/articleshow/136311687.cms",
+          "source": "ET Tech",
+          "published": 1796092594
+        },
+        {
+          "title": "OpenAI struggles to close a $20 billion funding round",
+          "summary": "The Financial Times reports investors are worried about OpenAI's valuation and ability to raise cash.",
+          "why_it_matters": "Doubts about the money behind AI could affect the whole AI boom and tech jobs.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports/articleshow/136316093.cms",
+          "source": "ET Tech",
+          "published": 1796105387
+        },
+        {
+          "title": "OpenAI countersues Apple over stolen trade secrets claims",
+          "summary": "Apple had sued OpenAI earlier. OpenAI now says Apple took confidential information through a former employee and hurt competition.",
+          "why_it_matters": "Two of tech's biggest names are in open legal conflict.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "source": "The Verge AI",
+          "published": 1796066047
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India and New Zealand draw Test series 0-0 after rain",
+          "summary": "Rain ruined the last day. The draw pushes both teams further from the World Test Championship final.",
+          "why_it_matters": "India's path to the final now looks harder.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1796130862
+        },
+        {
+          "title": "Gambhir hits back at critics over Siraj's non-selection",
+          "summary": "India coach Gautam Gambhir said everyone can question his decisions but no one can question his intention.",
+          "why_it_matters": "It signals pressure on the coach over team selection.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1564880.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1796130960
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "generated_at": 1796145766,
+  "items_scanned": 185,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
