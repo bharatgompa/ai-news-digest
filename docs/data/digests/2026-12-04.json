@@ -1,0 +1,201 @@
+{
+  "headline": "India's Parliament passes the delimitation bills for women's reservation, Nvidia's CEO is grilled in the US Senate, and Bitcoin sinks on encryption fears.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Parliament passes Delimitation Bills, opening the way for 33% women's reservation",
+          "summary": "The Rajya Sabha passed the Delimitation Bill with 177 votes for and 65 against. This clears the way for one-third of seats in Parliament to be reserved for women.",
+          "why_it_matters": "It could change who represents people in Parliament and how seats are drawn.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
+          "source": "The Hindu - National",
+          "published": 1796347689
+        },
+        {
+          "title": "Rahul Gandhi alleges a ₹1,000-crore deal to get votes for the bills",
+          "summary": "Modi said a new political era has begun and criticised the Congress, SP and AAP for opposing the bills. Rahul Gandhi hit back, alleging a ₹1,000-crore deal to secure the numbers.",
+          "why_it_matters": "The row shows the bills will stay politically heated.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/rahul-gandhi-press-meet-on-delimitation-bills-passing-in-delhi-on-december-3-2026/article71773391.ece",
+          "source": "The Hindu - National",
+          "published": 1796347007
+        },
+        {
+          "title": "Modi begins a three-day Tirupati visit",
+          "summary": "The PM will pray at Tirumala on Dec 4 and attend a conference of top police officers on Dec 5 and 6. Security has been tightened, and over two lakh women are to give him a reception.",
+          "why_it_matters": "It is the longest PM visit to Tirupati, with heavy security and traffic arrangements in the area.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796327822
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Iran says more tankers hit sea mines in the Strait of Hormuz",
+          "summary": "Iran's Revolutionary Guards say an oil tanker is on fire after hitting a sea mine. Separately, a sailor from Gujarat died in an attack on an Indian-registered vessel near Hormuz.",
+          "why_it_matters": "Hormuz carries much of the world's oil, so attacks there can push up fuel prices and put Indian crews at risk.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1796342400
+        },
+        {
+          "title": "Russia hits a Kyiv shopping centre in a wave of drone and missile attacks",
+          "summary": "The number of drones and missiles overwhelmed Kyiv's air defences and caused deaths. Zelenskyy is asking for more interceptors, and the US is seeking European help to supply them.",
+          "why_it_matters": "The war is intensifying while Ukraine is short of air defence missiles.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796336489
+        },
+        {
+          "title": "El Niño is the strongest on record, UN weather agency says",
+          "summary": "This year's El Niño, a warming of Pacific waters that shifts weather worldwide, is the strongest since records began in 1950. Global temperatures are being pushed to new highs.",
+          "why_it_matters": "It can affect monsoon rains, crops and food prices in India.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796291352
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "RBI is expected to raise interest rates today",
+          "summary": "Governor Sanjay Malhotra announces the policy decision at 10 AM. Analysts expect a 25 basis point (0.25 percentage point) hike in the repo rate, the rate at which RBI lends to banks, to 5.75%.",
+          "why_it_matters": "A rate hike can raise loan EMIs and change returns on debt funds.",
+          "importance": 5,
+          "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+          "source": "LiveMint Markets",
+          "published": 1796346937
+        },
+        {
+          "title": "Bitcoin has fallen about 32% in a month",
+          "summary": "Bitcoin dropped to about $52,000, its lowest since September 2024. Big tech firms backed a push for stronger encryption over fears that AI or quantum computers could crack current security.",
+          "why_it_matters": "The crash shows how fragile crypto is when fear hits.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
+          "source": "ET Markets",
+          "published": 1796302652
+        },
+        {
+          "title": "Banks are auctioning pledged gold as prices fall",
+          "summary": "Falling gold prices and RBI's loan-to-value rules are leaving some gold loan borrowers short. Lenders are putting jewellery up for public auction.",
+          "why_it_matters": "Anyone with a gold loan should check whether their pledged jewellery is still worth enough.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-why-are-banks-auctioning-pledged-jewellery-after-gold-prices-fall-and-what-can-you-do-to-avoid-it-11796309802793.html",
+          "source": "LiveMint Money",
+          "published": 1796313962
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Travelstack raises ₹298 crore from anchor investors before IPO",
+          "summary": "Travel tech company Travelstack raised ₹298.2 crore from anchor investors. Its IPO opens for bids tomorrow.",
+          "why_it_matters": "It is the main IPO opening in the next trading session.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
+          "source": "Inc42",
+          "published": 1796310409
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Nvidia's Jensen Huang grilled in the US Senate over chips smuggled to China",
+          "summary": "Huang admitted AI chips were smuggled into China and blamed leaks in the supply chain. Senator Warren said he lied and may be referred for prosecution, and he was also questioned about an affair with a former Megaspeed executive.",
+          "why_it_matters": "It could lead to tougher US limits on AI chip sales and put pressure on the world's key AI company.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796338951
+        },
+        {
+          "title": "Big tech urges faster move to stronger encryption amid AI risks",
+          "summary": "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others backed US government advice to upgrade encryption quickly. It followed a warning from the NSA, and Anthropic said its AI had advanced the maths behind some modern encryption.",
+          "why_it_matters": "It could force banks and apps to upgrade security, and it hit Bitcoin prices.",
+          "importance": 4,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge AI",
+          "published": 1796293710
+        },
+        {
+          "title": "Anthropic plans an AI lab in India by early 2027",
+          "summary": "The AI company wants to set up an applied AI lab in India that will work with government agencies.",
+          "why_it_matters": "It points to more AI jobs and work in India.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+          "source": "Inc42",
+          "published": 1796305761
+        },
+        {
+          "title": "Google launches Gemini 4 Live and a live translator for 70+ languages",
+          "summary": "The new voice model responds more than three times faster than the one before it. The translation model supports over 70 languages.",
+          "why_it_matters": "Real-time voice and translation tools get faster and more natural.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-launches-gemini-4-live-live-translate-with-support-for-over-70-languages/articleshow/136397860.cms",
+          "source": "ET Tech",
+          "published": 1796264860
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "HSBC says AI could affect up to 75% of Indian IT business by end of FY27",
+          "summary": "The report says growth should recover to mid-single digits from FY29. Until then, AI is expected to push prices down.",
+          "why_it_matters": "It signals slow growth and hiring pressure at India's big IT firms.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
+          "source": "ET Tech",
+          "published": 1796278688
+        },
+        {
+          "title": "Razorpay reports a security breach and a ₹76.9 crore technical incident before its IPO",
+          "summary": "The payments company disclosed a security incident at its Malaysian unit and a separate technical incident in India.",
+          "why_it_matters": "It matters for a major Indian fintech heading to the stock market.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/",
+          "source": "Inc42",
+          "published": 1796294084
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "IPL 2027 auction on December 16 in Goa",
+          "summary": "282 players, 208 Indians and 74 overseas, will go up for 66 available slots.",
+          "why_it_matters": "It will decide how IPL teams are built for the next season.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1796321858
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-04",
+  "generated_at": 1796349559,
+  "items_scanned": 187,
+  "failed_sources": [
+    "Indian Express - India",
+    "Moneycontrol Business",
+    "Moneycontrol IPO News"
+  ]
+}
