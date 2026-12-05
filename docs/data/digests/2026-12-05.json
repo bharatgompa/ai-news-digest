@@ -1,0 +1,204 @@
+{
+  "headline": "India's Parliament passes a bill to enlarge the Lok Sabha, RBI raises interest rates, and Nvidia's boss faces Senate heat.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Parliament passes bill to expand Lok Sabha and redraw constituencies",
+          "summary": "A constitutional change cleared Parliament with 363 votes for and 166 against, just above the two-thirds needed. The Lok Sabha could grow from 543 to at most 850 seats.",
+          "why_it_matters": "It changes how much voice each state, including Andhra Pradesh and Telangana, gets in national politics.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece",
+          "source": "The Hindu - National",
+          "published": 1796457166
+        },
+        {
+          "title": "PM Modi credits Andhra MPs' support for the delimitation bills",
+          "summary": "Speaking in Andhra Pradesh, Modi thanked the state's MPs for backing the bills and attacked Congress over them. The Opposition, including Owaisi and the Left parties, has questioned or protested the move.",
+          "why_it_matters": "It shows how politically charged the seat-redrawing debate is in the Telugu states.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/womens-bill-unmasked-the-real-face-of-congress-says-pm-modi/article71777241.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796413529
+        },
+        {
+          "title": "Odisha liquor tragedy death toll reaches 37",
+          "summary": "Five more people died in hospital, and 95 others are still being treated.",
+          "why_it_matters": "It is a serious public-health failure that could lead to action on illegal liquor.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece",
+          "source": "The Hindu - National",
+          "published": 1796456320
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "US fighter pilot rescued after jet downed in Strait of Hormuz",
+          "summary": "Donald Trump says the pilot is in great shape. He also said nobody knows exactly what happened to the plane.",
+          "why_it_matters": "The Strait of Hormuz is a key oil shipping route, so tension there can push up fuel prices.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796460039
+        },
+        {
+          "title": "Baloch separatists take about 30 miners hostage at Pakistan copper mine",
+          "summary": "Armed separatists reportedly seized at least 30 workers at the Reko Diq mining project in Balochistan.",
+          "why_it_matters": "It shows rising instability in a major mining project on India's western border.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1796459245
+        },
+        {
+          "title": "China tunnel fire kills 26",
+          "summary": "A truck caught fire inside a highway tunnel in Fujian province and the flames spread to other vehicles. The driver has been arrested.",
+          "why_it_matters": "It is one of the deadliest road accidents of the year.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796450738
+        },
+        {
+          "title": "John Bolton jailed for six months over classified material",
+          "summary": "Trump's former national security adviser was sentenced for sharing diary entries from high-level briefings with his family.",
+          "why_it_matters": "A former top US official going to jail is a rare and politically charged event.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796442488
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "RBI raises interest rates by 0.5 points: what it means for home loans",
+          "summary": "India's central bank raised its main lending rate by 50 basis points, or half a percentage point. Home loan borrowers will see higher monthly payments or longer loan terms.",
+          "why_it_matters": "If you have a home loan, your EMI will go up or your loan will last longer.",
+          "importance": 5,
+          "url": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
+          "source": "LiveMint Money",
+          "published": 1796460194
+        },
+        {
+          "title": "SEBI changes market closing and F&O expiry rules from December 7",
+          "summary": "Regular trading for eligible stocks will run until 3:30 pm, and the closing auction will be cut to 10 minutes. Expiring derivatives will settle using the average price from 3 to 3:30 pm.",
+          "why_it_matters": "It changes how index and stock derivatives contracts settle on expiry day.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+          "source": "LiveMint Markets",
+          "published": 1796451971
+        },
+        {
+          "title": "US lost 6,000 jobs in November; Fed still expected to raise rates",
+          "summary": "Economists had expected job gains, but US employers cut jobs instead. Traders still expect the US central bank to raise rates next week and twice more in 2027.",
+          "why_it_matters": "US rate moves affect global markets, the dollar and foreign investment flows into India.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+          "source": "ET Markets",
+          "published": 1796442856
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "OYO's parent PRISM to launch IPO next week",
+          "summary": "PRISM, which owns the hotel brand OYO, plans to open its IPO, when a company first sells shares to the public, within the next week.",
+          "why_it_matters": "It is one of the most awaited public offers from an Indian startup.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/",
+          "source": "Inc42",
+          "published": 1796374348
+        },
+        {
+          "title": "Razorpay plans ₹2,700 crore IPO",
+          "summary": "The payments company plans to spend 63% of the IPO money on technology and operating costs. Its core business is profitable but it is funding costly new bets.",
+          "why_it_matters": "It is a big fintech listing, close to the reader's own field.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
+          "source": "LiveMint Markets",
+          "published": 1796430638
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Nvidia chief Jensen Huang's Senate testimony deepens trouble over chip smuggling",
+          "summary": "Huang said 'I don't recall' or 'I don't know' more than 250 times in nearly 12 hours of closed-door testimony. Nvidia also told regulators its late quarterly report is tied to a problem with leadership 'tone at the top'.",
+          "why_it_matters": "Nvidia is central to the AI boom, so trouble at the top can shake the whole industry.",
+          "importance": 4,
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "source": "TechCrunch AI",
+          "published": 1796410335
+        },
+        {
+          "title": "OpenAI's yearly revenue reportedly flat at about $50 billion",
+          "summary": "Revenue was reportedly stagnant for the quarter, partly due to a billing issue with two new models. Ad revenue may be improving.",
+          "why_it_matters": "It shows whether the AI boom is actually turning into steady income.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch AI",
+          "published": 1796429687
+        }
+      ]
+    },
+    {
+      "title": "Tech & Engineering",
+      "stories": [
+        {
+          "title": "Chrome to stop trusting popular HTTPS certificates in March as quantum fears grow",
+          "summary": "Google is speeding up its move to security that can resist future quantum computers. The US government is also urging a switch, and India has put Aadhaar and NPCI on alert.",
+          "why_it_matters": "Websites and payment systems may need to upgrade their encryption.",
+          "importance": 3,
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "source": "Ars Technica",
+          "published": 1796414960
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Flipkart asks RBI to move its lending business to PhonePe",
+          "summary": "Flipkart has reportedly asked RBI for permission to transfer its non-bank lending licence to PhonePe.",
+          "why_it_matters": "It signals a reshuffle in Indian fintech and consumer lending.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+          "source": "Inc42",
+          "published": 1796397891
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India squad picks: Samson dropped again, Jadeja over Axar in ODIs",
+          "summary": "The selectors left out Sanju Samson again and chose Ravindra Jadeja over Axar Patel for ODIs. Young batter Vaibhav Sooryavanshi appears to have forced his way in.",
+          "why_it_matters": "Team selection is a top talking point for Indian cricket fans.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1796453996
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-05",
+  "generated_at": 1796461249,
+  "items_scanned": 160,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
