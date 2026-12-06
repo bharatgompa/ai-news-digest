@@ -1,0 +1,121 @@
+{
+  "headline": "Bitcoin crashes on fears that AI has found weaknesses in internet security codes, while Israel says it killed Hamas's military chief.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Parliament's winter session set for just 8 days, Opposition protests",
+          "summary": "The winter session will run from December 21 to 30, with the Christmas holiday taken into account. Opposition parties say the short session makes Parliament increasingly irrelevant.",
+          "why_it_matters": "Fewer sitting days means less time to debate and pass laws that affect everyday life.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece",
+          "source": "The Hindu - National",
+          "published": 1796541759
+        },
+        {
+          "title": "Banks ask gold loan borrowers for sudden extra payments after gold price fall",
+          "summary": "As gold prices dropped, the value of pledged gold fell below the limits banks allow against loans, so lenders are asking borrowers to pay extra money. The central bank has told lenders to be sensitive and auction gold only as a last resort.",
+          "why_it_matters": "Anyone with a loan against gold jewellery could be asked to top up money at short notice.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+          "source": "LiveMint Markets",
+          "published": 1796482704
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Israel says it killed Hamas's military chief in Gaza strike",
+          "summary": "The Israeli military says Nafiz Sabih, head of Hamas's armed wing, was killed in an overnight strike. A relative confirmed his death to Al Jazeera.",
+          "why_it_matters": "The killing of such a top commander could change how the Gaza conflict goes from here.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796544835
+        },
+        {
+          "title": "US fighter jet downed in Strait of Hormuz, pilot rescued",
+          "summary": "Donald Trump says the pilot is in great shape but nobody knows exactly what happened to the plane.",
+          "why_it_matters": "The Strait of Hormuz is a key oil shipping route, so any military incident there can affect fuel prices.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796497455
+        },
+        {
+          "title": "Militants attack Pakistan mining project, eight killed",
+          "summary": "Eight people, three of them foreigners, were killed in an attack on the Reko Diq mining project in Balochistan. Dozens more were held hostage.",
+          "why_it_matters": "It shows the security risk in India's neighbourhood and for big foreign investments there.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796527281
+        },
+        {
+          "title": "US military carries out first execution since 1961",
+          "summary": "Nidal Hasan, who killed 13 unarmed personnel at Fort Hood in Texas 17 years ago, was executed by firing squad. It was the first military execution in the US since 1961.",
+          "why_it_matters": "It ends a years-long legal battle and is a rare event in US justice.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796507309
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Bitcoin falls below $42,000, lowest in nearly 3 years",
+          "summary": "Bitcoin dropped as much as 22% to about $41,985, its lowest since January 2024. Investors are worried that advances in AI and quantum computers could eventually weaken the codes that protect digital money.",
+          "why_it_matters": "It is a big, sudden loss for crypto holders, though officials say there is no immediate widespread threat.",
+          "importance": 4,
+          "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
+          "source": "LiveMint Markets",
+          "published": 1796541861
+        },
+        {
+          "title": "Gold and silver recover from 15-month lows ahead of US interest rate decision",
+          "summary": "Gold is near $3,793 an ounce and silver at $46.24, helped by weak US jobs data. Investors await the US Fed's December 8-9 decision.",
+          "why_it_matters": "The Fed's decision can move global markets, including Indian shares and gold prices.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
+          "source": "LiveMint Markets",
+          "published": 1796484515
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "OpenAI and Anthropic say they found weaknesses in internet security codes",
+          "summary": "The two AI firms separately found flaws in some of the cryptography, the math that keeps online data private, and told the US government. They say it is not an immediate threat and urge faster move to newer, unaffected standards.",
+          "why_it_matters": "It shows AI can now find serious security flaws, and it is behind the Bitcoin sell-off.",
+          "importance": 5,
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News (150+ pts)",
+          "published": 1796491351
+        },
+        {
+          "title": "Nvidia CEO said 'I do not recall' 138 times in closed-door US Senate testimony",
+          "summary": "Jensen Huang also said 'I don't know' 122 times when questioned by US lawmakers. The questioning reportedly covered chip smuggling.",
+          "why_it_matters": "It shows growing political scrutiny of the company at the centre of the AI boom.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "source": "TechCrunch AI",
+          "published": 1796489111
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-06",
+  "generated_at": 1796547076,
+  "items_scanned": 137,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
