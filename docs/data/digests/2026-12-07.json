@@ -1,0 +1,171 @@
+{
+  "headline": "Israel's Eisenkot forms a new government, India's Parliament-linked seat and women's quota moves reach state assemblies, and the US weighs oversight of AI encryption work.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Andhra Pradesh Assembly meets to back seat-redrawing and women's quota Bills",
+          "summary": "Andhra Pradesh's Assembly is holding a special session to approve the national Bills on redrawing seat counts and reserving one-third of seats for women. Chief Minister Naidu recalled that he moved a similar resolution exactly 31 years ago.",
+          "why_it_matters": "It could mean more seats and more women in the legislatures that shape Telugu states' politics.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-assembly-to-ratify-delimitation-womens-reservation-bills-in-special-session/article71784476.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796621009
+        },
+        {
+          "title": "Telangana warns of Nipah virus after cases in Jagtial",
+          "summary": "Health officials issued an advisory after reported cases in Jagtial district, linked to drinking palm toddy contaminated by the virus.",
+          "why_it_matters": "Nipah is a dangerous virus, so avoiding raw palm toddy is a sensible precaution in affected areas.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-issues-advisory-against-nipah-after-reported-cases-in-jagtial-district/article71785635.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796619455
+        },
+        {
+          "title": "Pawan Kalyan asks Telangana to back more Assembly seats for both Telugu states",
+          "summary": "Andhra Deputy CM Pawan Kalyan says the 2014 state split law promised more Assembly seats in both states, but it has never been carried out. He wants Telangana to put Telugu interests above party lines on the delimitation Bill.",
+          "why_it_matters": "The seat-redrawing fight could change political weight for both Telugu states.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796636593
+        },
+        {
+          "title": "Telangana unveils new policies and 51 industrial parks at Hyderabad investment summit",
+          "summary": "At the Invest Telangana Global Summit, the state government announced new policies and 51 industrial parks. Defence Minister Rajnath Singh and CM Revanth Reddy laid the foundation stone for the 'Gandhi Sarovar' project.",
+          "why_it_matters": "More industrial parks could bring jobs and investment to Hyderabad and beyond.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece",
+          "source": "The Hindu - National",
+          "published": 1796634515
+        },
+        {
+          "title": "Six youths from Macherla die in car crash near Nagarjunasagar",
+          "summary": "Their car reportedly lost control at about 90 km/h on a ghat road, police said.",
+          "why_it_matters": "A sad reminder of how dangerous speed is on hill roads.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-youths-from-macherla-killed-in-car-crash-near-nagarjunasagar-in-andhra-pradesh/article71785796.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796626710
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Eisenkot says he has formed a government to replace Netanyahu",
+          "summary": "Former Israeli military chief Gadi Eisenkot says he has formed an 'emergency government' and will keep negotiating to widen his coalition. Far-right minister Ben-Gvir has attacked him for working with 'terror supporters'.",
+          "why_it_matters": "A change of leadership in Israel could shift the course of the Gaza war and wider region.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796636092
+        },
+        {
+          "title": "US says fighter jet downed near Hormuz was hit by friendly fire",
+          "summary": "The US military says an American F-16 was accidentally targeted by another US aircraft. The pilot ejected and was rescued.",
+          "why_it_matters": "It shows how tense and crowded the Gulf region is, a key route for oil.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796604321
+        },
+        {
+          "title": "Pakistan blames India's spy agency for copper mine attack that killed eight",
+          "summary": "Pakistan accuses India's intelligence agency of planning the attack. India calls the claim baseless.",
+          "why_it_matters": "It adds to already strained India-Pakistan relations.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796628436
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Wall Street starts 23-hour weekday trading",
+          "summary": "US stock exchanges now trade 23 hours a day on weekdays, making it easier for investors in Asia to trade US shares in their own daytime. Thinner overnight trading could mean bigger price swings.",
+          "why_it_matters": "It makes buying US shares from India easier, but also riskier at odd hours.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796617500
+        },
+        {
+          "title": "Bitcoin falls to its lowest in almost three years",
+          "summary": "Bitcoin dropped to about $40,950 over the weekend, its lowest since January 2024, before recovering to near $47,000. Fears that AI could break encryption are being blamed.",
+          "why_it_matters": "It shows how fragile crypto prices remain.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms",
+          "source": "ET Tech",
+          "published": 1796620941
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "OYO parent PRISM sets IPO price band of ₹12–13",
+          "summary": "PRISM, the company behind OYO hotels, plans a ₹3,350 crore IPO, when a company first sells shares to the public. It values the company at about ₹23,000 crore.",
+          "why_it_matters": "It is one of several big new-age company IPOs this week.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
+          "source": "Inc42",
+          "published": 1796615368
+        },
+        {
+          "title": "Fibe sets IPO price band at ₹170–179 a share",
+          "summary": "Lending app Fibe set its price band, valuing the company at about ₹6,800 crore. Atomberg's IPO opens on December 11 with a fresh issue cut to ₹425 crore.",
+          "why_it_matters": "A busy week of tech IPOs is starting.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
+          "source": "Inc42",
+          "published": 1796617168
+        },
+        {
+          "title": "Swara Baby cuts IPO size by 21% after weak demand; Travelstack only 17% subscribed",
+          "summary": "FirstCry's subsidiary Swara Baby cut its IPO to ₹631.7 crore after undersubscription. FabHotels parent Travelstack's IPO was only 17% subscribed on day 2.",
+          "why_it_matters": "Investor demand for new-age IPOs looks muted.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/",
+          "source": "Inc42",
+          "published": 1796618103
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "US government moves to oversee AI work on encryption",
+          "summary": "Reports say the US NSA, its spy agency, is weighing rules like security clearances for AI cryptography work. OpenAI's Sam Altman said the government wants oversight of this work.",
+          "why_it_matters": "It shows governments now see AI as a threat to the codes that protect banking and messages.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-sam-altman-says-us-government-to-oversee-cryptography/articleshow/136512463.cms",
+          "source": "ET Tech",
+          "published": 1796609373
+        },
+        {
+          "title": "Nvidia probe row: Commerce chief accused of meddling, AG defends Nvidia",
+          "summary": "A report says Commerce Secretary Lutnick interfered so much in Nvidia investigations that his deputies went to the FBI. The US Attorney General said he doesn't think Nvidia broke any laws.",
+          "why_it_matters": "It affects how strictly the US polices chip sales to China.",
+          "importance": 3,
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "source": "Hacker News (150+ pts)",
+          "published": 1796588496
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-07",
+  "generated_at": 1796636968,
+  "items_scanned": 146,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
