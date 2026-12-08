@@ -1,0 +1,214 @@
+{
+  "headline": "Nipah virus deaths in Telangana put the state on alert, Germany's far-right AfD takes a state government, and the US threatens troop pullbacks over a possible shutdown.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Nipah virus kills two in Telangana's Jagtial; more than 400 contacts being watched",
+          "summary": "Two deaths from the Nipah virus, a dangerous bat-borne infection, have been confirmed in Jagtial, with test results for two more awaited. Authorities are tracking 428 people who came in contact with the sick and advise avoiding palm toddy and fruit bitten by bats.",
+          "why_it_matters": "This is a serious outbreak in your home region, and the precautions are simple but worth knowing.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796723256
+        },
+        {
+          "title": "Andhra Pradesh sets up Nipah helpline and isolation beds",
+          "summary": "Andhra Pradesh opened a helpline (9032384168) and readied 56 isolation beds in six government hospitals. It also plans screening at airports and seaports.",
+          "why_it_matters": "The virus is being treated as a risk beyond Telangana, so neighbouring states are preparing.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/nipah-deaths-in-telangana-put-andhra-pradesh-on-alert-isolation-beds-helpline-set-up/article71790552.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796728773
+        },
+        {
+          "title": "India and US finish three days of talks on first phase of trade deal",
+          "summary": "The two countries wrapped up talks on the first phase of a trade agreement. Changes in US tariffs have forced more negotiation, though India's Commerce Minister Goyal says a deal is likely in the coming days.",
+          "why_it_matters": "A deal could ease US tariffs that hurt Indian exporters and the jobs tied to them.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/article71770603.ece",
+          "source": "The Hindu - National",
+          "published": 1796729191
+        },
+        {
+          "title": "Cancer drug prices fall over 50% in a month after government caps dealer margins",
+          "summary": "After the Centre capped the profit margins that traders can add, prices of cancer drugs dropped by more than half in a month.",
+          "why_it_matters": "Cheaper cancer treatment can ease a huge financial burden on families.",
+          "importance": 4,
+          "url": "https://indianexpress.com/article/india/cancer-drug-prices-fall-nppa-trade-margin-cap-pharmarack-data-10996412/",
+          "source": "Indian Express - India",
+          "published": 1796712372
+        },
+        {
+          "title": "Jagtial bans toddy sale and drinking for a week over Nipah",
+          "summary": "All licensed and unlicensed toddy shops and vending points in Jagtial district have been ordered shut for a week.",
+          "why_it_matters": "Palm toddy is one suspected route for the virus, so this is a direct public-health step.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/week-long-ban-on-toddy-collection-sale-and-consumption-in-telanganas-jagtial-district-amid-nipah-cases/article71790587.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796725051
+        },
+        {
+          "title": "Telangana gets ₹2.87 lakh crore in investment proposals, mostly for data centres",
+          "summary": "Chief Minister Revanth Reddy has received proposals worth ₹2.87 lakh crore from 53 companies. The largest share is for data centres.",
+          "why_it_matters": "If these projects are built, they could create tech and infrastructure jobs in Telangana.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-attracts-287-lakh-crore-investment-proposals-from-53-companies-largest-share-from-data-centre-infra/article71790518.ece",
+          "source": "The Hindu - National",
+          "published": 1796729041
+        },
+        {
+          "title": "Pakistani troops and experts may be in Yemen, India's foreign ministry tells MPs",
+          "summary": "The Ministry of External Affairs told a parliamentary panel that Pakistani military experts and troops may have been deployed in Yemen.",
+          "why_it_matters": "It points to Pakistan's growing military role abroad, which matters for India's security thinking.",
+          "importance": 3,
+          "url": "https://indianexpress.com/article/india/pakistani-military-troops-deployed-yemen-mea-parliamentary-panel-10996781/",
+          "source": "Indian Express - India",
+          "published": 1796727922
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Far-right AfD takes power in a German state for the first time since World War Two",
+          "summary": "Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt after a first vote fell one short of a majority. Opponents had tried to stop the party from forming its first regional government.",
+          "why_it_matters": "It is a major shift in German politics and a signal for the rest of Europe.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796730145
+        },
+        {
+          "title": "Pentagon prepares to pull US troops from Europe and halt Ukraine aid if government shuts down",
+          "summary": "The US military is preparing these steps if the government shuts down after the 11 December budget deadline. The move is meant to pressure both parties into a deal.",
+          "why_it_matters": "It could hit Ukraine and US allies, and it shows how a budget fight could shake global security.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796725297
+        },
+        {
+          "title": "Iran says it captured a US drone boat near the Strait of Hormuz",
+          "summary": "Iran posted photos and video of a beached US drone boat that it says helped rescue a downed F-16 pilot.",
+          "why_it_matters": "The Strait of Hormuz carries much of the world's oil, so any US-Iran clash there can move fuel prices.",
+          "importance": 3,
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "source": "Ars Technica",
+          "published": 1796670163
+        },
+        {
+          "title": "India-Bangladesh Ganges water treaty expires this week with no talks on a successor",
+          "summary": "The 30-year pact on sharing Ganges water runs out this week. The neighbours have not discussed what comes next amid rising tensions.",
+          "why_it_matters": "Water sharing affects millions of farmers on both sides and tests India's ties with Bangladesh.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1796723032
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "US Federal Reserve expected to raise interest rates by 0.25 points",
+          "summary": "The Fed is widely expected to raise rates at its final meeting of the year because inflation is still above target. That would take its benchmark rate to around 4.1%.",
+          "why_it_matters": "Higher US rates can pull money out of India, weaken the rupee and shake Sensex and Nifty.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
+          "source": "ET Markets",
+          "published": 1796726467
+        },
+        {
+          "title": "Tesla and SpaceX call off merger talks; Tesla loses $168 billion in value",
+          "summary": "The two Elon Musk companies could not agree on how much Tesla was worth, and the talks collapsed. Tesla's market value fell by about $168 billion in a record drop.",
+          "why_it_matters": "It is one of the biggest one-day stock wipeouts ever and affects global tech investors.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms",
+          "source": "ET Markets",
+          "published": 1796706705
+        },
+        {
+          "title": "Gold in India has fallen 31% from its January peak",
+          "summary": "Gold prices have dropped sharply since January. One fund house says gold now trades about 21.6% below its fair value.",
+          "why_it_matters": "A big fall changes the picture for anyone holding or thinking of buying gold.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/gold-price-drop-in-2026-prices-fall-31-from-january-peak-in-india-should-investors-buy-now-or-wait-for-a-recovery-11796730126166.html",
+          "source": "LiveMint Money",
+          "published": 1796730383
+        },
+        {
+          "title": "India's inflation crossed 6% in October; RBI raises next-year forecast to 5.3%",
+          "summary": "Price rises went past the 6% limit that RBI, India's central bank, is comfortable with. RBI now expects inflation of 5.3% for FY27.",
+          "why_it_matters": "Inflation eats into your investment returns and savings.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/how-much-of-your-mutual-fund-returns-does-inflation-eat-up-see-the-calculation-as-rbi-raises-fy27-cpi-forecast-to-53-11796721264536.html",
+          "source": "LiveMint Money",
+          "published": 1796724725
+        },
+        {
+          "title": "SEBI's new closing auction rules start today",
+          "summary": "The stock market regulator SEBI has introduced a 10-minute closing auction from 3:30 to 3:40 PM to set closing prices. After 3:36 only limit orders, which fix the price you will pay or accept, are allowed.",
+          "why_it_matters": "It changes how closing prices of stocks get set.",
+          "importance": 3,
+          "url": "https://www.youtube.com/shorts/R3lWE6hUL7k",
+          "source": "CA Rachana Ranade",
+          "published": 1796647831
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Fibe IPO opens December 10 to raise ₹1,418.81 crore",
+          "summary": "Social Worth Technologies, which runs the Fibe lending app, will sell shares at ₹170-179. The issue has ₹750.42 crore of new shares and ₹668.39 crore of existing holders' shares.",
+          "why_it_matters": "It is the next big IPO, when a company first sells shares to the public, to open.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/fibe-ipo-opens-on-december-10-price-band-issue-size-key-dates-and-5-things-investors-should-know-about-mainboard-ipo-11796725934624.html",
+          "source": "LiveMint Markets",
+          "published": 1796726914
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "OpenAI, Nvidia, Microsoft and Notion back a common way for AI agents to work together",
+          "summary": "The companies agreed to adopt shared standards so AI agents on different platforms can share skills, plugins and instructions.",
+          "why_it_matters": "It could decide how AI agent tools get built, which matters for AI engineering careers.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "source": "The Verge AI",
+          "published": 1796667972
+        },
+        {
+          "title": "Nvidia made a secret deal with China, its lawyer tells US Congress",
+          "summary": "Nvidia's top lawyer admitted to 'non-public' conditions agreed with China to get key technology. A report says DeepSeek used technology covered by that deal to train an advanced AI model in 2024.",
+          "why_it_matters": "It deepens the US-China fight over AI chips and could bring tighter rules.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms",
+          "source": "ET Tech",
+          "published": 1796698533
+        },
+        {
+          "title": "New York Times sues SpaceX over its Grok AI chatbot",
+          "summary": "The newspaper says Grok was trained on its articles without permission and repeats them. The case was filed in a San Francisco federal court.",
+          "why_it_matters": "Copyright cases like this will shape how AI companies can use news and other content.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "source": "The Verge AI",
+          "published": 1796729734
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-08",
+  "generated_at": 1796730724,
+  "items_scanned": 178,
+  "failed_sources": []
+}
