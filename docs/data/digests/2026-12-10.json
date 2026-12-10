@@ -1,0 +1,144 @@
+{
+  "headline": "Nvidia's CEO takes a $1 salary amid a chip-smuggling scandal, the US Fed raises rates and signals more, and Indian equity fund inflows crash while gold ETFs boom.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Andhra Pradesh Cabinet clears Vizag tech city plan, 3-day licences for small businesses",
+          "summary": "The Andhra Pradesh Cabinet approved proposals for a Bay Tech City in Visakhapatnam and licences for small businesses within three days. It also cleared a draft bill to protect lawyers and their families and property from attacks.",
+          "why_it_matters": "It signals the state's push for tech investment and easier business setup.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/proposals-for-bay-tech-city-in-vizag-licences-in-three-days-for-msmes-get-ap-cabinet-nod/article71799479.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1796914117
+        },
+        {
+          "title": "Telangana sets power policy for data centres, with 51% from renewable sources",
+          "summary": "Telangana adopted an open-ended policy for supplying power to data centres. It requires 51% of the power to come from renewable sources.",
+          "why_it_matters": "It could draw data centre investment to Hyderabad and create tech infrastructure jobs.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-adopts-open-ended-policy-for-power-supply-to-data-centres/article71799392.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796912902
+        },
+        {
+          "title": "KTR says Andhra is planning another project from Nagarjuna Sagar, with Telangana's connivance",
+          "summary": "BRS leader KTR alleged that Andhra Pradesh is planning a new lift irrigation scheme from Nagarjuna Sagar, besides the Palnadu water-grid tunnel. He says this would leave Telangana's Krishna basin dry.",
+          "why_it_matters": "The Krishna river water dispute between the two Telugu states keeps flaring up.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1796915309
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Nvidia cuts CEO Jensen Huang's pay to $1 and warns of possible fines",
+          "summary": "Nvidia filed a delayed report saying Huang's salary is cut to $1 after a scandal tied to alleged chip smuggling to China. The company also warned it may owe large fines over deliveries to Taiwan and is reviewing its export compliance.",
+          "why_it_matters": "It shows how serious the fallout is for the world's most important AI chip maker.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796897425
+        },
+        {
+          "title": "US-Ukraine tensions grow as Rubio calls Zelensky 'ungrateful'",
+          "summary": "Zelensky said the Trump administration does not want Ukraine to win the war. US Secretary of State Rubio replied by calling him ungrateful, while Putin refused to give any timeline for ending the war.",
+          "why_it_matters": "Weaker US support could change how and when the Ukraine war ends.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796844351
+        },
+        {
+          "title": "Gunmen kill teacher, abduct 25 students in Nigeria school raid",
+          "summary": "Armed men attacked a school in Nigeria, killed a teacher and kidnapped 25 students. Armed groups have repeatedly targeted schools there.",
+          "why_it_matters": "It is a fresh reminder of the severe danger to schoolchildren in parts of Nigeria.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796887666
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Equity mutual fund inflows fall 79% to a 3.5-year low in November",
+          "summary": "Equity fund inflows dropped to ₹6,929 crore from ₹32,994 crore in October, while debt funds saw ₹28,667 crore flow out. Gold and silver ETFs took in a record ₹18,355 crore.",
+          "why_it_matters": "As a SIP investor, you can see that money is moving toward gold while stock fund buying cools.",
+          "importance": 4,
+          "url": "https://www.livemint.com/money/personal-finance/amfi-equity-mutual-fund-inflows-hit-a-3-5-year-low-in-nov-falling-79-what-drove-the-sharp-decline-experts-explain-11796898239012.html",
+          "source": "LiveMint Money",
+          "published": 1796899020
+        },
+        {
+          "title": "US Fed raises interest rates by 0.25 points and signals more hikes",
+          "summary": "The US Federal Reserve raised rates by 0.25 percentage points and hinted at further increases in 2027. Gold and silver fell, and the Dow dropped over 500 points on inflation data.",
+          "why_it_matters": "Higher US rates can pull money out of Indian markets and weaken the rupee.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
+          "source": "ET Markets",
+          "published": 1796908749
+        },
+        {
+          "title": "Traders urge RBI to pause gold-loan auctions as gold prices fall",
+          "summary": "A traders' body says falling gold prices put 5.6 crore families at risk and estimates 40% of gold loan accounts have crossed loan-to-value limits. It wants a 90-day halt on auctions and six months of relief.",
+          "why_it_matters": "Families who pledged jewellery could lose it if prices keep falling.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/gold-loan-crisis-traders-body-urges-rbi-to-halt-jewellery-auctions-seeks-6-month-relief-as-5-6-cr-families-face-risk-11796903853689.html",
+          "source": "LiveMint Money",
+          "published": 1796915887
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "InCred IPO 69% subscribed on day 2; Fibe IPO 31% on day 1",
+          "summary": "InCred Holdings' IPO was 69% subscribed after its second day, led by large institutional buyers. Fibe's IPO was 31% subscribed on day one, with the institutional portion fully taken.",
+          "why_it_matters": "These are the two IPOs open for bidding now.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/incred-ipo-subscribed-67-on-day-2-till-now-qibs-lead-demand/",
+          "source": "Inc42",
+          "published": 1796904302
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Giant US AI data centre project halted as funding stalls",
+          "summary": "Nscale paused construction of a huge data centre being built for Anthropic. It is waiting for Nvidia to back a bridge loan.",
+          "why_it_matters": "It suggests the AI building boom is running into money limits.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms",
+          "source": "ET Tech",
+          "published": 1796875819
+        },
+        {
+          "title": "DeepSeek weighs IPO at up to $250 billion value",
+          "summary": "China's DeepSeek is considering a stock market listing, with a filing as early as February. It was valued at about $90 billion after a funding round in October.",
+          "why_it_matters": "It would be one of the largest AI listings and show how fast Chinese AI is growing.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136620905.cms",
+          "source": "ET Tech",
+          "published": 1796901039
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-10",
+  "generated_at": 1796916138,
+  "items_scanned": 190,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
