@@ -1,0 +1,181 @@
+{
+  "headline": "Israel's new government takes over, a Kyiv car bomb kills senior officers, and Nvidia's chief faces angry US lawmakers over chip smuggling.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "India-Bangladesh Ganga water treaty expires with no renewal",
+          "summary": "The treaty that shares Ganga river water between India and Bangladesh has run out. India says the old terms were one-sided and has declined to renew them, while Bangladesh accuses India of stalling.",
+          "why_it_matters": "It could strain ties with a key neighbour and affect water for millions of farmers on both sides.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796949724
+        },
+        {
+          "title": "Andhra Pradesh notifies 12,864-acre Bay Tech City near Visakhapatnam",
+          "summary": "The state has declared the Visakhapatnam project a Special Development Area with its own administrative set-up. The aim is to speed up infrastructure and bring in investment.",
+          "why_it_matters": "It could bring new jobs to North Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnams-12864-acre-bay-tech-city-notified-as-special-development-area/article71804682.ece",
+          "source": "The Hindu - National",
+          "published": 1797005555
+        },
+        {
+          "title": "EPFO sets 777-day lock-in for second part of first-job incentive",
+          "summary": "Under the new Viksit Bharat Rozgar scheme, first-time employees can get up to ₹15,000 in two instalments. The second instalment stays in the employee's PF account for 777 days, earning interest, before going to the bank account.",
+          "why_it_matters": "It affects anyone starting their first formal job and when they can actually use the money.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/pmvbry-epfo-announces-777-day-lock-in-for-second-instalment-of-employment-incentive-how-will-it-be-paid-11796990049663.html",
+          "source": "LiveMint Money",
+          "published": 1796991075
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Eisenkot takes over as Israel's prime minister, ousting Netanyahu",
+          "summary": "Gadi Eisenkot's new government has taken office and Trump has invited him to the White House. Netanyahu says he will keep fighting, and Israeli attacks in Gaza and the West Bank continued.",
+          "why_it_matters": "A change of leadership in Israel could shift the course of the Gaza conflict and US policy.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796989239
+        },
+        {
+          "title": "Car bomb in Kyiv kills three senior Ukrainian military figures",
+          "summary": "An explosion in central Kyiv killed four people, including three senior military officers. One was Brig Gen Serhiy Sirchenko, the highest-ranking Ukrainian officer killed in 12 years.",
+          "why_it_matters": "It is a major blow to Ukraine's military leadership and shows the war reaching its capital.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796998967
+        },
+        {
+          "title": "Ebola cases in DR Congo pass 13,000",
+          "summary": "Violence in affected areas and the lack of a vaccine for this strain are hampering efforts to contain the outbreak.",
+          "why_it_matters": "A large uncontrolled outbreak risks spreading further across the region.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797001353
+        },
+        {
+          "title": "Cyclone Kaani hits Maldives after flooding Sri Lanka",
+          "summary": "The Maldives has declared a state of national disaster as the cyclone lashes the islands.",
+          "why_it_matters": "Another major storm in the region near India.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796962658
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Nifty gains nearly 1% this week but stuck below 26,000",
+          "summary": "Indian shares rose despite a global sell-off driven by worries over AI spending and interest rates, helped by foreign buying in IT stocks. The Sensex closed Friday at 84,605, up 765 points. Sticky inflation and new listings may keep the market range-bound.",
+          "why_it_matters": "Your index funds are steady for now, but a decisive breakout is still missing.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
+          "source": "LiveMint Markets",
+          "published": 1796999304
+        },
+        {
+          "title": "Tata Sons promises to list within 180 days of shareholder approval",
+          "summary": "Tata Sons told the RBI, India's central bank, it will meet the listing requirement within 180 days. Rahul Gandhi called it a forced transfer of control and Tata Trusts chairman Noel Tata opposes it.",
+          "why_it_matters": "A listing of India's biggest business group would be a landmark event for investors.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+          "source": "LiveMint Markets",
+          "published": 1796994757
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "InCred IPO ends 4.41 times subscribed; Fibe, PRISM and Atomberg also open",
+          "summary": "InCred's share sale closed with demand 4.41 times the shares on offer. Fibe was 38% subscribed on day 2 with weak retail demand, PRISM (OYO's parent) 40% on day 1, and Atomberg 2 times on day 1. Travelstack (FabHotels) listed 3.9% below its issue price.",
+          "why_it_matters": "A busy week of public offerings is testing how much appetite investors have for new listings.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+          "source": "Inc42",
+          "published": 1797000056
+        },
+        {
+          "title": "Navi files draft papers for ₹3,000 crore IPO",
+          "summary": "Sachin Bansal's fintech company filed documents dated December 10 to raise up to ₹3,000 crore. Separately, Navi reported a ₹131 crore profit for the first half of this financial year.",
+          "why_it_matters": "Another fintech name is heading to the stock market.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/startups/prosus-backed-fintech-navi-plans-to-raise-up-to-323-7-million-in-ipo/articleshow/136642429.cms",
+          "source": "ET Tech",
+          "published": 1796962742
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Nvidia chief faces angry US lawmakers over chips smuggled to China",
+          "summary": "Jensen Huang testified in Congress for the third time this month and said Nvidia will keep ownership of the AI computer systems it supplies to regional cloud firms. Lawmakers remained unhappy after he admitted its chips had been smuggled into China.",
+          "why_it_matters": "Tighter US rules on AI chips could affect the whole AI industry and Nvidia's shares.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1796987753
+        },
+        {
+          "title": "Anthropic raises its rating of risk from AI doing AI research",
+          "summary": "The company now calls the risk of AI models being used to train their successors \"uncertain\", up from \"low\", citing advances in its latest models and security concerns.",
+          "why_it_matters": "A leading AI lab is saying its own systems are getting harder to judge for safety.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/articleshow/136640788.cms",
+          "source": "ET Tech",
+          "published": 1796956169
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Raphe mPhibr becomes India's first defence-tech unicorn",
+          "summary": "The startup raised ₹200 crore in a funding round that values it at $2.25 billion.",
+          "why_it_matters": "It shows investor money flowing into Indian defence technology.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+          "source": "Inc42",
+          "published": 1796984030
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "Nitish Kumar Reddy wants game time in the Sri Lanka ODI series",
+          "summary": "Reddy is India's leading seam all-rounder in one-day cricket but did not play in the recent New Zealand series.",
+          "why_it_matters": "It hints at selection for India's coming one-day series against Sri Lanka.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1566593.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797001424
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-11",
+  "generated_at": 1797006165,
+  "items_scanned": 192,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
