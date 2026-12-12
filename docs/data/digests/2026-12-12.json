@@ -1,0 +1,208 @@
+{
+  "headline": "OpenAI launches a new flagship AI model, OYO's parent IPO opens, and a Milwaukee mosque attack and Gaza strikes dominate world news.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Andhra CM Naidu opens ₹550-crore solar project in Kuppam",
+          "summary": "Chief Minister Chandrababu Naidu inaugurated a solar power project spread over 594 acres in Kuppam. It is expected to benefit 32,106 farmers.",
+          "why_it_matters": "It is a big power and farm-support project in Andhra Pradesh, with another ₹2,314 crore of industrial projects launched the same visit.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-cm-naidu-inaugurates-550-crore-solar-power-project-in-kuppam/article71807760.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1797085550
+        },
+        {
+          "title": "Supreme Court orders bank pensions revised using the RBI formula",
+          "summary": "The Supreme Court told banks that were members of the Indian Banks' Association in 1993 to raise eligible retirees' pensions using the formula for RBI pensioners. Arrears are due from March 1, 2019, and must be paid within three months.",
+          "why_it_matters": "Many retired bank staff stand to get higher pensions and back payments.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/retirees-cant-be-treated-as-spent-force-supreme-court-orders-banks-iba-revise-pension-rbi-staff-employees-formula-11797063405267.html",
+          "source": "LiveMint Money",
+          "published": 1797064904
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "One killed in attack on Milwaukee mosque",
+          "summary": "Police describe it as a targeted attack on the Muslim community. The 19-year-old suspect, who wore body armour with a swastika on it, was shot dead by an armed individual.",
+          "why_it_matters": "It is a serious hate attack in the US that is likely to raise security fears for religious communities.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797085298
+        },
+        {
+          "title": "Blast at Serbian explosives factory kills several, injures hundreds",
+          "summary": "Local officials say a number of people died and hundreds were hurt when an explosion ripped through the factory.",
+          "why_it_matters": "It is a major industrial disaster with a large number of casualties.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797075193
+        },
+        {
+          "title": "Russia and Ukraine back Trump-proposed Christmas and New Year ceasefires",
+          "summary": "Putin and Zelensky each spoke separately with President Trump about a planned prisoner swap and short ceasefires. Both signalled support.",
+          "why_it_matters": "It could bring a brief pause in the war and a possible step towards talks.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797055334
+        },
+        {
+          "title": "Gaza strikes continue as Israel's new PM takes office",
+          "summary": "Doctors saved a baby delivered by emergency surgery after an Israeli air strike killed his mother. The attacks have dented hopes of calm with the arrival of Israel's new prime minister, Gadi Eisenkot.",
+          "why_it_matters": "It shows the Gaza conflict is still deadly despite a change in Israeli leadership.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797079479
+        },
+        {
+          "title": "US Senate passes funding bill to avoid government shutdown",
+          "summary": "The Senate approved spending legislation the House had already passed. It now goes to President Trump to sign.",
+          "why_it_matters": "It keeps US government services running and removes a source of market worry.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797047654
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Retail investors largely skip the government's SAIL share sale",
+          "summary": "Retail investors bid for only 16.5% of the shares reserved for them in the government's offer to sell SAIL shares. Big investors bid 6.74 times their portion, so the government will offer an extra 3.5% stake.",
+          "why_it_matters": "It shows how much appetite there is for government share sales.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms",
+          "source": "ET Markets",
+          "published": 1797049584
+        },
+        {
+          "title": "Wall Street braces for Oracle and Micron earnings after a rough week",
+          "summary": "US markets fell last week and now look to results from Oracle and Micron. Investors are worried about heavy AI spending and are watching a Senate hearing on chip export controls.",
+          "why_it_matters": "US tech moves often set the tone for Indian markets and IT stocks.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
+          "source": "ET Markets",
+          "published": 1797048154
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "OYO parent PRISM's ₹3,350 crore IPO is open until December 15",
+          "summary": "The IPO opened December 11 and was subscribed 0.44 times on day one. Money raised is meant for debt repayment and general business needs; Marriott has reportedly put in about ₹50 crore.",
+          "why_it_matters": "It is the main IPO open right now.",
+          "importance": 4,
+          "url": "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html",
+          "source": "LiveMint Markets",
+          "published": 1797078049
+        },
+        {
+          "title": "InCred Holdings IPO closes 4.41 times subscribed",
+          "summary": "InCred Holdings' IPO ended its third and final day of bidding with demand 4.41 times the shares on offer.",
+          "why_it_matters": "The listing is the next event to watch for this IPO.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+          "source": "Inc42",
+          "published": 1797000056
+        },
+        {
+          "title": "Fintech firm Navi files for ₹3,000 crore IPO",
+          "summary": "Navi has filed draft papers for an IPO made up entirely of new shares worth ₹3,000 crore. Founder Sachin Bansal holds about 81% of the company.",
+          "why_it_matters": "It adds another fintech to India's IPO pipeline.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
+          "source": "Inc42",
+          "published": 1797070409
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "OpenAI launches GPT-6.3 Astra, its new flagship AI model",
+          "summary": "OpenAI says the model is more efficient and can understand audio and video directly for the first time, rather than converting them into text or still images first.",
+          "why_it_matters": "It sets a new benchmark for AI tools that engineers build on.",
+          "importance": 5,
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "published": 1797015600
+        },
+        {
+          "title": "Nvidia's Jensen Huang faces tough questions in Congress, and Nvidia will rent rather than sell chips to some clouds",
+          "summary": "A US lawmaker called Nvidia's handling of chip exports possible 'criminal activity or incredible negligence'. Huang said Nvidia will keep ownership of systems it supplies to regional cloud providers to curb chip smuggling to China.",
+          "why_it_matters": "It shows growing US pressure on the world's most important AI chip maker.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "source": "TechCrunch AI",
+          "published": 1797004767
+        },
+        {
+          "title": "OpenAI delays reveal of its hardware device to 2027",
+          "summary": "Fortune reports OpenAI will not show its consumer device in 2026 as planned. Separately, it has set up a mainland China subsidiary and lined up Chinese manufacturers for a pocket AI device.",
+          "why_it_matters": "It signals when OpenAI's first consumer gadget may arrive and where it will be made.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
+          "source": "ET Tech",
+          "published": 1797042794
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Anthropic to join the Nasdaq 100 on December 21",
+          "summary": "Anthropic, which has had a bumpy time since going public, will be added to the Nasdaq 100 index alongside General Motors, Hilton, Kimberly-Clark and Medline.",
+          "why_it_matters": "Index funds that track it will have to buy the stock, marking a milestone for the AI industry.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms",
+          "source": "ET Tech",
+          "published": 1797049794
+        },
+        {
+          "title": "Ryanair and Jet2 data breaches hit about 575,000 passengers",
+          "summary": "Ryanair says about 500,000 passengers were affected, and Jet2 says 75,000 customers had limited personal data exposed.",
+          "why_it_matters": "It is a reminder that travel bookings can leak personal data.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797074095
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India drop Shreyas Iyer for first Sri Lanka ODI, Ishan Kishan plays",
+          "summary": "On the eve of the series opener, captain Shubman Gill said Ishan Kishan comes in at No. 4 because of his good form and left-handed batting. India are back playing Sri Lanka after two years, and Jasprit Bumrah returns.",
+          "why_it_matters": "It shows India's thinking as they build towards the World Cup.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1566683.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797079822
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-12",
+  "generated_at": 1797089714,
+  "items_scanned": 168,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
