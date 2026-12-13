@@ -1,0 +1,167 @@
+{
+  "headline": "India and Canada seal a trade deal, a deadly factory blast shakes Serbia, and OYO's parent PRISM readies its IPO.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "India and Canada finish a free trade deal",
+          "summary": "Prime Ministers Narendra Modi and Mark Carney said they have finished talks on a free trade agreement. Both countries will cut or remove most tariffs (import taxes) on each other's goods.",
+          "why_it_matters": "Cheaper trade could help Indian exporters of jewellery, medicines, textiles and more.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797161660
+        },
+        {
+          "title": "Telangana will oppose Karnataka's plan to raise Almatti dam height",
+          "summary": "Telangana minister Uttam Kumar Reddy said the state will firmly oppose Karnataka's proposal to make the Almatti dam taller. He said there will be no compromise on Telangana's rights to Krishna river water.",
+          "why_it_matters": "River water sharing directly affects farmers and drinking water in Telangana.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-will-firmly-oppose-karnatakas-proposal-on-almatti-dam-height-increase-uttam-kumar-reddy/article71810562.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1797170077
+        },
+        {
+          "title": "Five killed as wrong-side car hits bus near Anakapalli",
+          "summary": "A car driving on the wrong side of the highway hit a state bus near Anakapalli in Andhra Pradesh. The bus was carrying Ayyappa devotees to Sabarimala.",
+          "why_it_matters": "It is a sad reminder of how deadly wrong-side driving is on highways.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1797167893
+        },
+        {
+          "title": "Government tells messaging apps to enforce SIM binding for new accounts by Jan 1",
+          "summary": "After reports that the government might drop the rule, it clarified that messaging apps must link new accounts to a SIM card by January 1.",
+          "why_it_matters": "Apps like WhatsApp may soon work differently on your phone, and it is meant to curb fraud.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+          "source": "Inc42",
+          "published": 1797094662
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Serbia factory blasts kill 13, injure about 1,800",
+          "summary": "Explosions at a factory near Belgrade killed 13 people and injured nearly 1,800, and residents have not been allowed to return home. Authorities have not ruled out sabotage.",
+          "why_it_matters": "It is one of Europe's deadliest industrial blasts in years, and the cause is still unknown.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797164750
+        },
+        {
+          "title": "Belgium's prime minister resigns after budget talks fail",
+          "summary": "Bart De Wever quit after months of failed negotiations over the country's budget.",
+          "why_it_matters": "It leaves political uncertainty in a key European Union country.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797102184
+        },
+        {
+          "title": "One killed in attack on a Milwaukee mosque",
+          "summary": "A 19-year-old wearing body armour with a swastika attacked the mosque and killed one person. He was shot dead by an armed individual.",
+          "why_it_matters": "It is being treated as a targeted attack on the Muslim community.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797085298
+        },
+        {
+          "title": "Israeli strikes in Gaza dent hopes under new Israeli prime minister",
+          "summary": "Fresh Israeli air strikes have shattered a sense of cautious optimism after Gadi Eisenkot became prime minister. Doctors in Gaza saved a baby delivered from a mother killed in a strike.",
+          "why_it_matters": "The strikes make a calmer period in the conflict look less likely.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797079479
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Nifty ends week near 26,000 after a third weekly gain",
+          "summary": "The Nifty 50 closed at 25,921.80, up nearly 1% for the week. Analysts say it needs to stay above 26,000 to keep rising.",
+          "why_it_matters": "Your index fund is recovering but has not yet reached its record high.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html",
+          "source": "LiveMint Markets",
+          "published": 1797168968
+        },
+        {
+          "title": "Gold heads for its worst year since 2013, Bitcoin down 45%",
+          "summary": "Gold is down around 14% in 2026, its worst annual run since 2013, while Bitcoin has fallen about 45%. Indian gold prices tell a different story.",
+          "why_it_matters": "It is a reminder that even safe-looking assets can fall sharply.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/gold-faces-its-worst-annual-performance-since-2013-as-bitcoin-crashes-45-what-does-this-mean-for-your-investments-11797162093982.html",
+          "source": "LiveMint Money",
+          "published": 1797162564
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "OYO parent PRISM's ₹3,350 crore IPO draws Marriott",
+          "summary": "Marriott International has put about ₹50 crore into PRISM's ₹3,350 crore IPO (when a company first sells shares to the public), according to sources. PRISM owns OYO.",
+          "why_it_matters": "A big global hotel firm backing the IPO is a notable vote of confidence.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+          "source": "Inc42",
+          "published": 1797083863
+        },
+        {
+          "title": "Maharashtra power utility MSEDCL plans ₹10,000 crore IPO",
+          "summary": "MSEDCL would be India's first state-owned electricity distribution company to list its shares. It plans to use up to ₹9,500 crore to repay borrowings.",
+          "why_it_matters": "It could open the way for other state power companies to list.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+          "source": "ET Markets",
+          "published": 1797141896
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "OpenAI reportedly missed most revenue targets in November",
+          "summary": "Reports say OpenAI fell short of most of its revenue goals last month, pointing to a slowdown.",
+          "why_it_matters": "It raises questions about whether the huge spending on AI is paying off.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source": "TechCrunch AI",
+          "published": 1797096475
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "BCCI sets strict rules for India players' media briefings",
+          "summary": "The cricket board banned personal remarks in media briefings. Its secretary will decide who gets to attend.",
+          "why_it_matters": "It tightens how India's team talks to the public.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1566839.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797168095
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-13",
+  "generated_at": 1797171966,
+  "items_scanned": 131,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
