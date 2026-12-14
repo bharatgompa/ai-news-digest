@@ -1,0 +1,206 @@
+{
+  "headline": "A Microsoft cloud outage grounds hundreds of IndiGo flights, a West Bengal coal mine blast traps over 50 workers, and Gansu's earthquake death toll climbs to 61.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "More than 50 workers feared trapped after coal mine explosion in West Bengal",
+          "summary": "An explosion at a coal mine in West Bengal has left more than 50 workers feared trapped underground. Rescuers are racing to reach them, and relatives say they have had no contact for over 24 hours.",
+          "why_it_matters": "It is another deadly mining accident in India and raises questions about mine safety.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797231465
+        },
+        {
+          "title": "IndiGo cancels over 200 flights after Microsoft cloud outage",
+          "summary": "India's biggest airline cancelled more than 200 flights after a Microsoft Azure cloud outage hit its systems. IndiGo says systems are restored, though reports say over 51,000 passengers were affected and Railways ran eight special trains.",
+          "why_it_matters": "It shows how one cloud failure can stop everyday services like air travel.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797234847
+        },
+        {
+          "title": "Congress attacks the proposed delimitation law",
+          "summary": "Congress calls the law 'patriarchy bachao' and says it attacks the Constitution's basic structure. It objects to expanding the Lok Sabha from 543 to up to 850 seats, using outdated Census figures, and linking the change to women's reservation.",
+          "why_it_matters": "Redrawing seats could change how much say each state, including Andhra Pradesh and Telangana, has in Parliament.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/congress-calls-delimitation-legislation-patriarchy-bachao-says-it-attacks-basic-structure-of-the-constitution/article71814452.ece",
+          "source": "The Hindu - National",
+          "published": 1797262255
+        },
+        {
+          "title": "Rajasthan assembly passes Uniform Civil Code Bill",
+          "summary": "Rajasthan's assembly cleared the Uniform Civil Code Bill while the Opposition boycotted the vote.",
+          "why_it_matters": "It adds another state to the push for common personal laws across religions.",
+          "importance": 3,
+          "url": "https://indianexpress.com/article/india/rajasthan-assembly-clears-uniform-civil-code-bill-amid-congress-walkout-opposition-boycott-11005124/",
+          "source": "Indian Express - India",
+          "published": 1797239328
+        },
+        {
+          "title": "Modi and Trump may meet at G20 as trade talks reach 'final stage'",
+          "summary": "PM Modi and US President Trump may meet at the G20 summit in Florida. Trade talks between the two countries are said to be in the final stage.",
+          "why_it_matters": "A trade deal could affect Indian exports and jobs.",
+          "importance": 3,
+          "url": "https://indianexpress.com/article/india/donald-trump-meet-pm-narendra-modi-g20-white-house-official-11005550/",
+          "source": "Indian Express - India",
+          "published": 1797257334
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Earthquake in China's Gansu kills 61",
+          "summary": "Buildings and homes collapsed in the quake, and dozens are believed to be trapped. Rescuers are searching in freezing weather.",
+          "why_it_matters": "The cold lowers the survivors' chances, so the toll may rise.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797260623
+        },
+        {
+          "title": "Israel's new cabinet approves inquiry into the 7 October 2023 attack",
+          "summary": "It is the first official investigation into the failures that let Hamas carry out the deadly attack. Gadi Eisenkot has formed a government, and Trump will host him in Florida next week.",
+          "why_it_matters": "It marks a major political shift in Israel and may affect the Gaza conflict.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797257649
+        },
+        {
+          "title": "Serbia blast death toll rises to 14",
+          "summary": "The blast in Barič injured more than 1,700 people and thousands remain displaced. The cause is still unclear, and officials warn against speculation.",
+          "why_it_matters": "It is a major disaster in Europe, and similar blasts at arms factories have raised sabotage fears.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797195581
+        },
+        {
+          "title": "Trump hosts G20 leaders at his Florida resort",
+          "summary": "World leaders are gathering near Miami. UK PM Burnham says he will demand a ceasefire from Putin if he joins by video, and Modi and Burnham agreed to push the India-UK trade deal forward.",
+          "why_it_matters": "The summit shapes trade and war diplomacy that can touch India.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797256174
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "India's inflation comes in lower than expected, bonds rally",
+          "summary": "November inflation undershot forecasts of 6.30%. Traders now expect the RBI, India's central bank, to raise rates by 25 points rather than 50 in coming meetings.",
+          "why_it_matters": "Slower rate hikes mean less pressure on loan EMIs.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+          "source": "ET Markets",
+          "published": 1797252679
+        },
+        {
+          "title": "Finance companies raise fixed deposit rates after RBI hike",
+          "summary": "The RBI raised its key rate by 0.50 points to 6.00%. Bajaj Finance and Shriram Finance now offer up to 8.95% on fixed deposits.",
+          "why_it_matters": "Savers get better returns, while borrowers face costlier loans.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html",
+          "source": "LiveMint Money",
+          "published": 1797247247
+        },
+        {
+          "title": "Food regulator flags DMart rice flour and KRBL's India Gate rice",
+          "summary": "FSSAI said DMart's Premia rice flour samples were unsafe because of excess pesticide chlorpyrifos. KRBL was told to recall affected India Gate Basmati batches.",
+          "why_it_matters": "These are common household brands, and both stocks are in focus.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-s-dmart-india-gate-rice-maker-krbl-stocks-in-focus-tomorrow-as-fssai-flags-irregularities-details-11797250974967.html",
+          "source": "LiveMint Markets",
+          "published": 1797254137
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Svatantra Microfin sets price band for ₹2,115 crore IPO",
+          "summary": "The microlender backed by Ananya Birla set a price band of ₹104–₹110. One lot is 136 shares, or ₹14,960 at the top of the band.",
+          "why_it_matters": "It is a large new public offering opening soon.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html",
+          "source": "LiveMint Markets",
+          "published": 1797256394
+        },
+        {
+          "title": "Atomberg and OYO parent PRISM IPOs: subscription status after day 2",
+          "summary": "Atomberg's IPO was subscribed 16.79 times by the end of day 2. OYO parent PRISM's was subscribed 80%, with the retail quota fully booked.",
+          "why_it_matters": "It shows how much demand there is for two big ongoing issues.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+          "source": "Inc42",
+          "published": 1797254145
+        }
+      ]
+    },
+    {
+      "title": "Tech & Engineering",
+      "stories": [
+        {
+          "title": "Microsoft Azure outage disrupts services across regions",
+          "summary": "Storage, virtual machines and databases were hit, and about 80% of affected virtual machines have been recovered. Microsoft says the issue is contained and customer data is safe.",
+          "why_it_matters": "It caused the IndiGo flight cancellations and shows the risk of depending on one cloud provider.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+          "source": "ET Tech",
+          "published": 1797216490
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "DeepSeek releases v4.1-Flash model",
+          "summary": "Chinese AI lab DeepSeek released a new version of its model, and the news drew heavy discussion among developers.",
+          "why_it_matters": "Cheap, strong models from rivals keep pushing prices and competition in AI.",
+          "importance": 3,
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "Hacker News (150+ pts)",
+          "published": 1797252017
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "KL Rahul named Delhi Capitals captain for IPL 2027",
+          "summary": "Rahul will work with new head coach Sourav Ganguly and assistant coach Yuvraj Singh.",
+          "why_it_matters": "It is a big leadership change for an IPL team.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797244477
+        },
+        {
+          "title": "Mitchell Marsh quits IPL to play in Pakistan's PSL",
+          "summary": "Marsh says the 11-week IPL is too long for him now. Fraser-McGurk and Raza have also skipped the IPL auction for the PSL.",
+          "why_it_matters": "The IPL is losing overseas players to a rival league and is open to reviewing salaries.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797261088
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-14",
+  "generated_at": 1797262673,
+  "items_scanned": 164,
+  "failed_sources": []
+}
