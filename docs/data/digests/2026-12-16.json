@@ -1,44 +1,35 @@
 {
-  "headline": "India and the US near an interim trade deal, 1,000 prisoners are swapped by Russia and Ukraine, and dozens of miners are trapped in a Bengal coal mine.",
+  "headline": "India-US trade pact lifts hopes while Russia and Ukraine swap thousands of prisoners, and Nvidia's turmoil deepens.",
   "sections": [
     {
       "title": "India",
       "stories": [
         {
-          "title": "Dozens of miners feared trapped after Bengal coal mine explosion",
-          "summary": "An explosion at a coal mine in Asansol, West Bengal has killed five people, and about 57 miners are feared trapped. The Army has joined the rescue, but toxic gas is slowing it down.",
-          "why_it_matters": "It is one of the country's worst mining accidents in a while, and the toll could still rise.",
-          "importance": 5,
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-          "source": "The Hindu - National",
-          "published": 1797362789
-        },
-        {
-          "title": "India and the US say they have mostly finished an interim trade deal",
-          "summary": "The two countries announced a 'substantial conclusion' of a temporary trade deal, and PM Modi called it important. It aims for $500 billion in trade by 2030.",
-          "why_it_matters": "It could lower trade barriers for Indian exporters, including Andhra Pradesh's shrimp sellers, and it lifted the rupee.",
-          "importance": 5,
-          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-          "source": "The Hindu - National",
-          "published": 1797361250
-        },
-        {
-          "title": "Tribal protesters besiege Chhattisgarh Assembly; vandalism row erupts",
-          "summary": "Protesters demanding reservation and land rights surrounded the state Assembly, and there was vandalism inside. The government blames Congress and has ordered a probe, while the opposition wants the Chief Minister to resign.",
-          "why_it_matters": "It is a political flashpoint over tribal rights in a state where those issues are sensitive.",
+          "title": "India-US interim trade deal expected to help Andhra Pradesh farmers",
+          "summary": "The Confederation of Indian Industry (CII), a business group, says the interim trade pact with the US will help exporters in Andhra Pradesh. Guntur chilli, Chittoor mango and Srikakulam cashew growers stand to gain.",
+          "why_it_matters": "Easier US sales could mean better prices for farmers and exporters in your home state.",
           "importance": 3,
-          "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
-          "source": "The Hindu - National",
-          "published": 1797360294
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/india-us-interim-trade-pact-will-help-andhra-pradesh-exporters-says-cii/article71822068.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1797419568
         },
         {
-          "title": "New LPG connections resume, but at a higher cost",
-          "summary": "The Centre is letting households waiting for new subsidised connections get 10-kg cylinders at market-determined prices. That means they will pay more than for the usual 14.2 kg subsidised cylinder.",
-          "why_it_matters": "New gas users in Telangana and elsewhere will pay more to get started.",
+          "title": "Hyderabad water supply from Singur and Manjeera may stop from January",
+          "summary": "Water supply from the Singur and Manjeera reservoirs is likely to halt from the first week of January. The Water Board is discussing ways to save water and find other sources.",
+          "why_it_matters": "Hyderabad residents could face water shortages in the coming months.",
           "importance": 3,
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/new-domestic-lpg-connection-release-resumes-at-a-higher-cost/article71818990.ece",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/water-supply-from-singur-manjeera-reservoirs-may-halt-from-january-first-week-hyderabad-water-board-md/article71819818.ece",
           "source": "The Hindu - Telangana",
-          "published": 1797348538
+          "published": 1797407973
+        },
+        {
+          "title": "Tribal protesters storm a state assembly over land and jobs",
+          "summary": "Tribal protesters demanding land and jobs stormed a state assembly in India, leading to a two-hour siege and violence with police. Rahul Gandhi has said he backs the Chhattisgarh tribal protest.",
+          "why_it_matters": "It shows growing unrest over land rights and jobs that is turning political.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797415367
         }
       ]
     },
@@ -46,31 +37,31 @@
       "title": "World",
       "stories": [
         {
-          "title": "Russia and Ukraine carry out their largest prisoner swap of the war",
-          "summary": "The two sides freed 1,000 prisoners of war each in Belarus after mediation by the US and the UAE. The swap was agreed in talks in Abu Dhabi last month.",
-          "why_it_matters": "It is a rare sign of cooperation between the two sides in a long war.",
+          "title": "Russia and Ukraine carry out their largest prisoner swap, as attacks continue",
+          "summary": "More than 3,000 prisoners are being exchanged over two days, with US envoys Kushner and Witkoff attending. Russia still hit Ukraine with deadly attacks while peace talks remain stalled.",
+          "why_it_matters": "It is a rare point of cooperation in a war with no peace deal in sight.",
           "importance": 4,
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "published": 1797356291
-        },
-        {
-          "title": "Trump to host Israel's newly elected prime minister Gadi Eisenkot",
-          "summary": "Trump confirmed he will host Eisenkot, Israel's newly elected prime minister, in the coming week. Trump also said a long-delayed sale of F-35 jets to Turkey is 'all set to go'.",
-          "why_it_matters": "It shows how US ties in the Middle East may shape up under Israel's new leadership.",
-          "importance": 3,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
           "source": "Al Jazeera",
-          "published": 1797360719
+          "published": 1797412313
         },
         {
-          "title": "Trump will answer questions under oath in his BBC lawsuit",
-          "summary": "Trump will give a deposition from January 19 in his lawsuit against the BBC over a documentary on the January 6 Capitol attack. He is seeking $10 billion in damages.",
-          "why_it_matters": "It is a high-profile legal fight between a sitting US president and a major news organisation.",
+          "title": "G20 ends with Trump saying Putin wants a deal but Zelensky does not",
+          "summary": "Ukraine dominated the two-day summit, which showed rifts between Trump and his allies over Russia. There was little progress on AI rules.",
+          "why_it_matters": "Splits among world powers make a quick end to the war less likely.",
           "importance": 3,
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
-          "published": 1797358978
+          "published": 1797415356
+        },
+        {
+          "title": "UK accuses Russia of cyberattack on its energy sector",
+          "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the alleged Russian attack.",
+          "why_it_matters": "Attacks on power systems show how conflicts now spill into everyday infrastructure.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797414524
         }
       ]
     },
@@ -78,40 +69,31 @@
       "title": "Markets & Money",
       "stories": [
         {
-          "title": "US Fed raises interest rates and hints at two more hikes in 2027",
-          "summary": "The US central bank raised rates by 0.25 percentage points and signalled two more increases next year. Wall Street fell, with the Dow down over 500 points on rate and AI worries.",
-          "why_it_matters": "Higher US rates can pull money out of emerging markets like India and weigh on gold and stocks.",
+          "title": "SBI raises its lending rates by up to 0.5 percentage points",
+          "summary": "State Bank of India raised two key loan rates by 0.50 points from December 15, and another by up to 0.15 points. These rates decide the interest on many home and car loans.",
+          "why_it_matters": "EMIs on floating-rate loans linked to these rates will go up.",
           "importance": 4,
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
-          "source": "ET Markets",
-          "published": 1797339307
-        },
-        {
-          "title": "Rupee strengthens on US trade deal; India's inflation is above RBI's limit",
-          "summary": "The rupee rose 0.2% to 91.99 per dollar after the US trade deal news. Government bond yields hit a three-week low, though November inflation was 6.17%, above the RBI's ceiling.",
-          "why_it_matters": "Inflation above the limit makes interest rate cuts, and cheaper loans, less likely.",
-          "importance": 3,
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
-          "source": "ET Markets",
-          "published": 1797337939
-        },
-        {
-          "title": "SEBI proposes freezing long-unused demat accounts",
-          "summary": "SEBI, the stock market regulator, wants to freeze debits on demat accounts after five years of inactivity and allow closing empty ones after seven. Public comments are due January 4.",
-          "why_it_matters": "If you hold an old, unused investment account, you may need to use or close it.",
-          "importance": 3,
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
-          "source": "ET Markets",
-          "published": 1797341341
-        },
-        {
-          "title": "Gold price dip leads to gold loan auction notices",
-          "summary": "A sharp fall in gold prices has left many gold loan borrowers with collateral worth less than expected. Lenders are sending auction notices.",
-          "why_it_matters": "Anyone with a gold loan should check their repayment status and talk to the lender.",
-          "importance": 3,
-          "url": "https://www.livemint.com/money/personal-finance/gold-loan-boom-auction-notices-borrowers-11797318039671.html",
+          "url": "https://www.livemint.com/money/personal-finance/sbi-lending-rates-rise-by-50-bps-check-revised-eblr-rllr-and-mclr-rates-and-their-impact-on-loan-emis-11797415052301.html",
           "source": "LiveMint Money",
-          "published": 1797331976
+          "published": 1797416507
+        },
+        {
+          "title": "Nvidia shares down nearly 50% from October peak",
+          "summary": "About $2.9 trillion of value is gone amid worries over its CEO's conduct, export limits and AI spending. Nvidia has also reportedly paused some AI chip shipments to China.",
+          "why_it_matters": "Nvidia is a bellwether for AI stocks worldwide, so its fall affects global markets and index funds.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
+          "source": "ET Markets",
+          "published": 1797399592
+        },
+        {
+          "title": "Rupee slips slightly to 92.11 per dollar",
+          "summary": "The rupee fell 12 paise on Wednesday as oil prices and the dollar rose. Hopes for the India-US trade deal limited the fall.",
+          "why_it_matters": "A weaker rupee makes imports like fuel costlier.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
+          "source": "ET Markets",
+          "published": 1797419379
         }
       ]
     },
@@ -119,22 +101,13 @@
       "title": "IPOs",
       "stories": [
         {
-          "title": "Svatantra Microfin's ₹2,115 crore IPO opens December 16",
-          "summary": "The IPO, when a company first sells shares to the public, runs December 16-18 with a price band of ₹104-110. The Ananya Birla-founded firm is India's second-largest microfinance NBFC.",
-          "why_it_matters": "It is the next big public share sale on the calendar.",
+          "title": "InCred Holdings lists at a small discount",
+          "summary": "The parent of lender InCred Financial Services began trading on BSE at 0.77% below its issue price.",
+          "why_it_matters": "It was a muted market debut with no listing gain.",
           "importance": 3,
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
-          "source": "ET Markets",
-          "published": 1797335536
-        },
-        {
-          "title": "Atomberg IPO closes with 132.55 times subscription; OYO parent's IPO closes at 1.74 times",
-          "summary": "Atomberg's IPO drew bids for 132.55 times the shares on offer, led by large non-institutional investors. OYO parent PRISM's ₹3,350 crore IPO closed at 1.74 times.",
-          "why_it_matters": "The gap shows very different investor appetite for the two offers.",
-          "importance": 3,
-          "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
+          "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
           "source": "Inc42",
-          "published": 1797344195
+          "published": 1797396060
         }
       ]
     },
@@ -142,31 +115,22 @@
       "title": "AI",
       "stories": [
         {
-          "title": "OpenAI launches 'Skydive' so ChatGPT can control your Mac",
-          "summary": "OpenAI upgraded ChatGPT's Mac app so it can click through apps and complete tasks by voice. It says it does this much faster than a person could, using its new GPT-6.1 Terra model.",
-          "why_it_matters": "AI that operates your computer directly is a step toward automating everyday office work.",
+          "title": "UK regulator orders Meta to let rival AI assistants on WhatsApp",
+          "summary": "Britain's competition regulator says Meta must allow rival AI agents on WhatsApp while it investigates. Meta had blocked them and launched its own Muse agent in India.",
+          "why_it_matters": "It could decide whether messaging apps can lock out rival AI assistants.",
           "importance": 3,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "source": "The Verge AI",
-          "published": 1797274800
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "TechCrunch AI",
+          "published": 1797338518
         },
         {
-          "title": "Perplexity raises money at a $35 billion valuation",
-          "summary": "The AI search startup raised funds with Nvidia taking part. Its shift to selling to businesses appears to be working.",
-          "why_it_matters": "It shows investors still back AI startups at huge valuations.",
+          "title": "Anthropic co-founder says humans can no longer keep pace with AI",
+          "summary": "Jack Clark says the point long predicted as the 'singularity' has begun.",
+          "why_it_matters": "It is a striking claim from a leading AI company about the pace of change.",
           "importance": 3,
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "source": "TechCrunch AI",
-          "published": 1797280912
-        },
-        {
-          "title": "Nvidia reportedly pauses some AI chip shipments to China",
-          "summary": "Nvidia is holding back shipments of several AI chips to China, even though US export rules technically allow the sales.",
-          "why_it_matters": "It affects the global AI chip supply and the US-China tech rivalry.",
-          "importance": 3,
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-          "source": "TechCrunch AI",
-          "published": 1797347474
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797357763
         }
       ]
     },
@@ -174,21 +138,51 @@
       "title": "Tech Industry & Jobs",
       "stories": [
         {
-          "title": "Karnataka High Court pauses ED probe into Myntra",
-          "summary": "The Enforcement Directorate had warned Myntra of penalties of up to $535 million for allegedly using a dummy company to get around foreign investment rules. The court stayed the notice.",
-          "why_it_matters": "It is a major test of how India enforces foreign investment rules on e-commerce.",
+          "title": "Infosys tells staff to spend 6 hours a day in office",
+          "summary": "Infosys's new rule says 3.5 hours is not enough and employees must spend six hours daily in the office.",
+          "why_it_matters": "It signals tighter workplace rules at major Indian IT employers.",
           "importance": 3,
-          "url": "https://economictimes.indiatimes.com/tech/startups/karnataka-hc-pauses-probe-of-myntra-after-potential-535-million-penalty-warning/articleshow/136760754.cms",
-          "source": "ET Tech",
-          "published": 1797341319
+          "url": "https://indianexpress.com/article/india/infosys-raises-minimum-office-hours-six-from-january-1-2027-11007901/",
+          "source": "Indian Express - India",
+          "published": 1797408890
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "IPL auction: Mumbai pay record ₹28 crore for Matheesha Pathirana",
+          "summary": "Mumbai Indians bought the Sri Lankan bowler for ₹28 crore, the highest ever in an IPL auction. Ben Stokes returned to KKR for ₹14 crore.",
+          "why_it_matters": "It sets a new price record for the world's richest cricket league.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797421321
+        },
+        {
+          "title": "Andhra legspinner Yeswanth sold for ₹15.25 crore to Sunrisers",
+          "summary": "B Yeswanth went to SRH for a record price for an uncapped player. Siddharth Joon also set a record for an uncapped player.",
+          "why_it_matters": "A Telugu state player earned a huge deal.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797422056
+        },
+        {
+          "title": "Harmanpreet's 110 takes India women to 286 against South Africa",
+          "summary": "India batted first in Paarl and posted 286 thanks to captain Harmanpreet Kaur's century. Kapp took three wickets.",
+          "why_it_matters": "It sets a strong target in the ODI.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1567307.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797423471
         }
       ]
     }
   ],
   "date": "2026-12-16",
-  "generated_at": 1797365932,
-  "items_scanned": 185,
-  "failed_sources": [
-    "Indian Express - India"
-  ]
+  "generated_at": 1797423713,
+  "items_scanned": 202,
+  "failed_sources": []
 }
