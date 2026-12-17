@@ -1,0 +1,160 @@
+{
+  "headline": "India and the EU sign a major trade deal, while oil prices push the rupee and bond markets lower and US states sue top AI firms.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "India and the European Union sign a free trade deal",
+          "summary": "India and the EU signed a trade agreement covering about two billion people and a quarter of the world's economy. PM Modi called it a historic turning point, and India also joins the EU's €93.5 billion Horizon Europe research programme.",
+          "why_it_matters": "Lower taxes on goods like textiles, leather and jewellery could help Indian exporters and the jobs they support.",
+          "importance": 5,
+          "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+          "source": "The Hindu - National",
+          "published": 1797488467
+        },
+        {
+          "title": "ED raids nine places in Kerala over the Messi visit money-laundering case",
+          "summary": "India's Enforcement Directorate searched a TV company's office and the homes of two former Kerala sports officials. The case is linked to a planned Messi visit and an alleged Rs 126-crore scam.",
+          "why_it_matters": "It is a big political and legal story in Kerala involving former ministers.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece",
+          "source": "The Hindu - National",
+          "published": 1797488976
+        },
+        {
+          "title": "Telangana releases draft plan to merge school and Intermediate education",
+          "summary": "The draft explains how school and Intermediate (classes 11-12) education would be merged into one system in government and private institutions. People can send their views online or in person until December 31.",
+          "why_it_matters": "It could change how schooling works for Telangana students and parents, and you can give feedback.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1797490041
+        },
+        {
+          "title": "Telangana Assembly session to begin on December 21",
+          "summary": "The Telangana Assembly will meet from December 21.",
+          "why_it_matters": "Expect debates on state policy and the ongoing political spat between KTR and CM Revanth Reddy.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/assembly-sessions-from-december-21/article71824268.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1797490396
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Trump vetoes bill to force release of more Epstein files",
+          "summary": "Trump rejected the bill minutes before the deadline. It would have forced his administration to release more files linked to the late sex offender Jeffrey Epstein.",
+          "why_it_matters": "It keeps a politically explosive issue alive in the US.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797487850
+        },
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in Syria",
+          "summary": "Four Nepalese UN peacekeepers died in the Golan Heights. Israel says its shells hit a UN position by mistake.",
+          "why_it_matters": "It could raise tensions in a region already on edge, which is also pushing up oil prices.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797482582
+        },
+        {
+          "title": "Four US states sue OpenAI, Anthropic, Google, Meta and SpaceX over risky AI",
+          "summary": "The states want to stop or limit the development of very powerful AI models until safety measures are in place. They are using existing laws rather than waiting for new ones.",
+          "why_it_matters": "It is the first big legal test of whether AI firms can be forced to slow down, and it could affect the AI industry's growth.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms",
+          "source": "ET Tech",
+          "published": 1797474602
+        },
+        {
+          "title": "Ukraine and Russia carry out the biggest prisoner swap of the war",
+          "summary": "More than 2,000 prisoners of war were exchanged over two days in Belarus. US envoys Kushner and Witkoff attended.",
+          "why_it_matters": "It is a rare sign of cooperation in the war, with the US involved.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797430978
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Rupee drops to 92.41 per dollar as oil prices climb",
+          "summary": "The rupee fell 28 paise as Brent crude rose to $88 a barrel and the Sensex and Nifty slipped. Indian bond prices also fell, and November inflation was 6.17%, above the RBI's comfort range for a second month.",
+          "why_it_matters": "Costlier oil can push up fuel and everyday prices, and may keep interest rates high for longer.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+          "source": "ET Markets",
+          "published": 1797486317
+        },
+        {
+          "title": "SEBI tightens gold ETF safety rules from January 7",
+          "summary": "Gold ETF vaults will need full insurance, daily valuation and physical checks. Gold ETFs drew ₹9,077 crore in November, 161% more than October.",
+          "why_it_matters": "It adds protection if you hold gold through mutual funds.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html",
+          "source": "LiveMint Money",
+          "published": 1797443047
+        },
+        {
+          "title": "Jefferies sets Nifty target of 29,500 for December 2027",
+          "summary": "The brokerage expects Indian shares to beat other emerging markets, implying roughly 12% upside. It favours financials, telecom and power companies.",
+          "why_it_matters": "A long-term view on Indian shares that is relevant to index-fund investors.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
+          "source": "ET Markets",
+          "published": 1797478570
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Fibe's parent lists at a small discount on the stock market",
+          "summary": "Social Worth Technologies, the parent of lending firm Fibe, listed at ₹175.10, 2.18% below its IPO price. Meanwhile, InCred Holdings ended its first day 8.53% above its IPO price.",
+          "why_it_matters": "Two lending-focused IPOs had mixed debuts.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/",
+          "source": "Inc42",
+          "published": 1797482091
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Google launches Gemini Titanium, an AI model built for cybersecurity",
+          "summary": "Google says it helped researchers find previously unknown security holes in critical systems. It comes as worries grow that AI could be used to automate cyberattacks.",
+          "why_it_matters": "AI is becoming a major tool for both defending and attacking computer systems.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source": "TechCrunch AI",
+          "published": 1797458471
+        },
+        {
+          "title": "Anthropic in talks to borrow about $17 billion to buy Nvidia chips",
+          "summary": "Banks and investment firms are reportedly arranging the loan. It would be the first deal under Nvidia's $500 billion partnership.",
+          "why_it_matters": "It shows how much money AI companies need just for computing power.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
+          "source": "ET Markets",
+          "published": 1797475645
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "generated_at": 1797491804,
+  "items_scanned": 196,
+  "failed_sources": []
+}
