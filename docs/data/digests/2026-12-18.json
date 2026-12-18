@@ -1,0 +1,172 @@
+{
+  "headline": "Bengal mine blast toll hits 42, India's inflation stays above RBI's target, and a US Senate grills the commerce chief over Nvidia chips reaching China.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Death toll in Bengal mine explosion rises to 42",
+          "summary": "Rescuers recovered the bodies of six more miners, taking the toll to 42, and the search continues. PM Modi held a meeting with top officials on the disaster.",
+          "why_it_matters": "It is one of the deadliest industrial accidents in recent times and will raise questions about mine safety.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+          "source": "The Hindu - National",
+          "published": 1797574593
+        },
+        {
+          "title": "Supreme Court refuses to stop survey order in Sambhal mosque dispute",
+          "summary": "The top court declined to stay the survey of the Shahi Jama Masjid, which is also claimed as a temple site. The surveyor's report will go to the trial court, which must first let all sides file objections.",
+          "why_it_matters": "It keeps a sensitive religious dispute moving through the courts.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
+          "source": "The Hindu - National",
+          "published": 1797573944
+        },
+        {
+          "title": "ED raids homes and offices of Punjab AAP leaders",
+          "summary": "The Enforcement Directorate, a federal agency that probes money crimes, searched premises linked to Aam Aadmi Party leaders in Punjab. The raids come a year before the state's assembly elections.",
+          "why_it_matters": "It adds political heat to Punjab ahead of next year's elections.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/punjab/ed-raids-punjab-aap-leaders-premises/article71829860.ece",
+          "source": "The Hindu - National",
+          "published": 1797573591
+        },
+        {
+          "title": "Former minister's brother stabbed to death in Warangal",
+          "summary": "Assailants entered the home of Kumaraswamy, brother of former minister Basavaraju Saraiah, in Kothawada and attacked him with knives. Police have shared only preliminary details so far.",
+          "why_it_matters": "It is a violent killing linked to a political family in Telangana.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/former-minister-basavaraju-saraiahs-brother-stabbed-to-death-in-warangal/article71829699.ece",
+          "source": "The Hindu - National",
+          "published": 1797575214
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Congress overrides Trump's veto of Epstein files bill",
+          "summary": "Hours after Trump vetoed the bill, saying it put victims' privacy at risk, Congress voted to override him. Trump says he has nothing to hide.",
+          "why_it_matters": "Overriding a president's veto is rare and is a sharp rebuke to Trump.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797572679
+        },
+        {
+          "title": "Iran attacks tankers near Iraq, oil prices stay high",
+          "summary": "Iran struck at least eight tankers near Iraq's Basra port, and crews were evacuated. Oil eased on Friday but is still heading for a weekly gain.",
+          "why_it_matters": "India imports most of its oil, so higher prices can push up costs and weaken the rupee.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms",
+          "source": "ET Markets",
+          "published": 1797559685
+        },
+        {
+          "title": "Zelensky says Trump's claim Ukraine doesn't want peace is 'nonsense'",
+          "summary": "Zelensky said Trump's remarks at the G20 summit in Miami showed he was taking Russia's side.",
+          "why_it_matters": "It shows strain over how the Ukraine war might end.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797519305
+        },
+        {
+          "title": "Philippines vice-president Sara Duterte removed and banned from politics",
+          "summary": "The Senate impeachment court convicted her of having unexplained wealth. She is 48.",
+          "why_it_matters": "It reshapes Philippine politics.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797506414
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "India's bond yields rise as inflation stays above target",
+          "summary": "November inflation was 6.17%, above the RBI's target range for a second month. Higher oil prices and a big government debt sale pushed bond yields up for a third day.",
+          "why_it_matters": "Higher inflation and yields can mean costlier loans and keep pressure on the rupee.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+          "source": "ET Markets",
+          "published": 1797574348
+        },
+        {
+          "title": "Rate hikes in focus worldwide as gold falls",
+          "summary": "The Bank of England held rates at 4% but said a February hike is possible, and the European central bank raised rates. Traders see a high chance of a US Federal Reserve hike in January, and gold is heading for a second weekly fall.",
+          "why_it_matters": "Global rates are rising, which affects markets and your investments.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
+          "source": "ET Markets",
+          "published": 1797559546
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Atomberg lists at 31% above its IPO price",
+          "summary": "The appliance maker listed on the NSE at ₹166 per share. OYO's parent PRISM listed more modestly, at ₹13.50 on the BSE, 3.85% above its IPO price.",
+          "why_it_matters": "Two high-profile new listings had very different debuts today.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+          "source": "Inc42",
+          "published": 1797568233
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "US senators grill commerce chief over Nvidia chips reaching China",
+          "summary": "Howard Lutnick defended his handling of AI chip exports in a three-hour hearing, and senators from both parties were openly sceptical. He said he will require chip makers to add software that disables smuggled chips, and Nvidia's board has been told to testify publicly next year.",
+          "why_it_matters": "It could change how AI chips are sold worldwide and how closely Nvidia is watched.",
+          "importance": 4,
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "source": "The Verge AI",
+          "published": 1797544583
+        },
+        {
+          "title": "Mistral releases two small open AI models rivalling Chinese ones",
+          "summary": "French startup Mistral released two smaller open-weight models, meaning developers can download and use them freely. It says they match Chinese rivals on performance and efficiency.",
+          "why_it_matters": "It gives engineers more strong, free models to build with.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source": "TechCrunch AI",
+          "published": 1797532177
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "EU fines TikTok $2 billion over addictive design",
+          "summary": "The EU found TikTok failed to assess the serious risks its scrolling design posed to its 189 million users in Europe, especially teens. It is the largest fine yet under the EU's strict tech law, and TikTok plans to appeal.",
+          "why_it_matters": "It signals tougher global rules for apps built to keep people scrolling.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+          "source": "ET Tech",
+          "published": 1797522777
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-18",
+  "generated_at": 1797575578,
+  "items_scanned": 183,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "ByteByteGo"
+  ]
+}
