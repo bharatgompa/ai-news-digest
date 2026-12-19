@@ -1,0 +1,194 @@
+{
+  "headline": "Ukraine hits a key Crimea bridge, Japan boosts defence spending, and Anthropic's market value tops $2 trillion.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Search goes on for miners trapped after West Bengal mine explosion",
+          "summary": "Rescuers are still looking for trapped workers after an explosion at a mine in West Bengal. Eight bodies have been located so far, and teams are working to bring them out.",
+          "why_it_matters": "It is a serious mining accident with a rising human toll.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+          "source": "The Hindu - National",
+          "published": 1797659200
+        },
+        {
+          "title": "Andhra Pradesh says no electricity price hike for a fourth year",
+          "summary": "The state government says it will not raise power tariffs again. It absorbed a revenue gap of ₹13,589 crore in 2024-25 and ₹12,632 crore in 2025-26.",
+          "why_it_matters": "Household electricity bills in Andhra Pradesh stay flat.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1797655487
+        },
+        {
+          "title": "Over 3 crore Aadhaar numbers of dead people deactivated",
+          "summary": "UIDAI, the agency that issues Aadhaar, has switched off more than 3 crore Aadhaar numbers belonging to people who have died. These numbers will never be given to anyone else.",
+          "why_it_matters": "It makes it harder for fraudsters to misuse a dead person's identity to claim welfare benefits.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
+          "source": "The Hindu - National",
+          "published": 1797657986
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea",
+          "summary": "Russia says Ukraine hit the bridge linking Russia to Crimea, and trains were briefly stopped. How much damage was done is unclear.",
+          "why_it_matters": "The bridge is a key supply route, so any lasting damage could shift the war.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797657213
+        },
+        {
+          "title": "Japan approves a big rise in defence spending",
+          "summary": "Japan's government cited a 'strong sense of crisis' and called China its greatest strategic challenge. Beijing accused Tokyo of threatening regional peace.",
+          "why_it_matters": "It raises tensions between two of Asia's biggest economies.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797649823
+        },
+        {
+          "title": "Luigi Mangione sentenced to over 35 years for killing a healthcare CEO",
+          "summary": "A court sentenced Mangione for the targeted killing of Brian Thompson. The victim's family gave tearful testimony, and Mangione apologised.",
+          "why_it_matters": "It closes one of the most-watched criminal cases in the US.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797638094
+        },
+        {
+          "title": "UN to name a caretaker chief after failing to pick a new secretary-general",
+          "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief. Antonio Guterres's term ends on December 31.",
+          "why_it_matters": "The world's top diplomatic body will begin the year without an elected leader.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797650894
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Japan raises interest rates to 1.5% as the dollar keeps strengthening",
+          "summary": "The Bank of Japan raised its rate to 1.5%, as expected. The dollar is heading for an eighth straight weekly gain, its longest run since July 2023.",
+          "why_it_matters": "A strong dollar can weigh on the rupee and on foreign money flowing into Indian markets.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+          "source": "ET Markets",
+          "published": 1797653971
+        },
+        {
+          "title": "US stocks rise for a third day, but Micron falls",
+          "summary": "Wall Street ended higher, with the Nasdaq up 7.7% in three sessions. Chipmaker Micron fell despite beating profit forecasts, citing export controls and weak China demand.",
+          "why_it_matters": "US market moves often set the mood for Indian stocks and tech companies.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+          "source": "ET Markets",
+          "published": 1797653594
+        },
+        {
+          "title": "SEBI to require approval for celebrity ads by financial firms",
+          "summary": "India's market regulator SEBI has set a common advertising code for regulated firms. Celebrity ads need prior approval and must say they are not investment advice, starting April 8, 2027.",
+          "why_it_matters": "It should reduce misleading financial promotions that tempt ordinary savers.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
+          "source": "ET Markets",
+          "published": 1797604015
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Atomberg lists more than 40% above its IPO price",
+          "summary": "Shares of Atomberg jumped over 40% above the issue price on their first day. PRISM, the Oravel Stays brand, ended its debut session 13.2% above its IPO price.",
+          "why_it_matters": "Two strong listings on one day show healthy appetite for new issues.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+          "source": "Inc42",
+          "published": 1797593553
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Anthropic's market value tops $2 trillion as shares jump 12%",
+          "summary": "Anthropic shares rose 12% ahead of joining the Nasdaq 100 index. That lifted the company's value above $2 trillion.",
+          "why_it_matters": "It shows how much money is flowing into AI and the engineers who build it.",
+          "importance": 4,
+          "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
+          "source": "LiveMint Markets",
+          "published": 1797644594
+        },
+        {
+          "title": "OpenAI launches GPT-Live-1.2, which can see and talk in real time",
+          "summary": "The new model brings live video chat to ChatGPT and to developers. It can see what you show it while listening and replying.",
+          "why_it_matters": "Assistants that watch and talk live open up new kinds of AI products to build.",
+          "importance": 3,
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI News",
+          "published": 1797580800
+        },
+        {
+          "title": "Google DeepMind safety researcher resigns, says AI safety is falling behind",
+          "summary": "Neel Nanda, who led work on understanding what happens inside AI models, said the field is not on track to solve the problem in time.",
+          "why_it_matters": "A senior insider is warning that safety research is lagging behind the technology.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms",
+          "source": "ET Tech",
+          "published": 1797651022
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Qualcomm confirms it is cutting jobs",
+          "summary": "The chip maker confirmed job cuts after its annual employee reviews. Reuters had earlier reported it as a performance-focused reduction.",
+          "why_it_matters": "It is another sign that tech companies are trimming staff even as AI spending booms.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/qualcomm-confirms-it-is-cutting-jobs/articleshow/136843237.cms",
+          "source": "ET Tech",
+          "published": 1797578702
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India and Sri Lanka go into a series decider in Ahmedabad",
+          "summary": "The final match will decide the series, with Rohit in fine touch. India want more support from the lower batting order.",
+          "why_it_matters": "It is the deciding match of an Indian team series.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797598814
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-19",
+  "generated_at": 1797660659,
+  "items_scanned": 175,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "CA Rachana Ranade",
+    "ByteByteGo"
+  ]
+}
