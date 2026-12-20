@@ -1,0 +1,152 @@
+{
+  "headline": "India win the ODI series with Kohli and Gill tons, a West Bengal mine disaster and a Surat fire kill dozens, and Israel sees its biggest protest yet.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "West Bengal mine blast: 35 of 42 bodies recovered so far",
+          "summary": "Rescuers have brought 35 of 42 bodies to the surface after an explosion in a West Bengal mine. Poisonous gases, damaged tunnels and poor airflow are slowing the work.",
+          "why_it_matters": "It is one of the deadliest industrial accidents in recent times and raises fresh questions about mine safety.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
+          "source": "The Hindu - National",
+          "published": 1797744206
+        },
+        {
+          "title": "Nine killed in fire at furniture warehouse in Surat",
+          "summary": "A fire broke out in a sofa warehouse at a textile park in Surat, Gujarat, on Sunday morning. Nine people died.",
+          "why_it_matters": "It is another deadly fire in a commercial building, which points to weak safety checks.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/gujarat/several-killed-blaze-furniture-warehouse-in-surat-at-gujarat-on-december-20-2026/article71837496.ece",
+          "source": "The Hindu - National",
+          "published": 1797745113
+        },
+        {
+          "title": "All-party meeting held before Parliament's Winter Session",
+          "summary": "Defence Minister Rajnath Singh chaired the meeting ahead of the session. The Opposition is expected to raise the voter list revision (SIR), tribal rights and banking reforms.",
+          "why_it_matters": "It shows which issues will dominate Parliament in the coming weeks.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+          "source": "The Hindu - National",
+          "published": 1797744705
+        },
+        {
+          "title": "Cyber thieves take ₹92 crore from BCCI and Maharashtra government accounts at Bank of Maharashtra",
+          "summary": "Hackers allegedly siphoned ₹92 crore from accounts of the cricket board (BCCI) and the Maharashtra government held at the bank. The bank says it has started assessing the breach.",
+          "why_it_matters": "A hack at a state-owned bank is a reminder to use digital banking safety steps.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html",
+          "source": "LiveMint Money",
+          "published": 1797727986
+        },
+        {
+          "title": "Andhra Pradesh removes sand-bag barrier across Tungabhadra after Telangana complaint",
+          "summary": "Andhra Pradesh authorities have begun removing a sand-bag bund across the Tungabhadra river. Telangana had written to the river board saying it blocked water flow.",
+          "why_it_matters": "It eases a water-sharing dispute between the two Telugu states.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/ap-authorities-take-to-removal-of-sand-bags-bund-across-tungabhadra/article71835412.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1797694563
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Thousands join Israel's biggest protest yet against the new government",
+          "summary": "Demonstrators in Tel Aviv lit bonfires and blocked a highway. Police say 29 officers were hurt and over 20 people were arrested.",
+          "why_it_matters": "It shows deep political tension in Israel at a time of regional conflict.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797732836
+        },
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in its waters",
+          "summary": "Romania, a NATO member, says Russia attacked three cargo ships in its waters. Worry is growing in Europe about Russian moves against Ukraine's backers.",
+          "why_it_matters": "An attack on a NATO country's waters raises the risk of the Ukraine war spreading.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797700960
+        },
+        {
+          "title": "Ukraine hits Russian bridge to Crimea, Russia says",
+          "summary": "Russia says Ukraine struck the bridge linking it to Crimea and trains were briefly stopped. How much damage was done is not clear.",
+          "why_it_matters": "The bridge is a key supply route, so any damage affects the war.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1797657213
+        },
+        {
+          "title": "US Vice President JD Vance jeered at Turning Point conservative event",
+          "summary": "Young men in the crowd chanted 'Never Vance' and 'End the war' as he took the stage. He called out hecklers.",
+          "why_it_matters": "It points to splits inside Trump's own supporter base over the war on Iran.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1797738468
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "India's net direct tax collection up 12% to ₹19.07 lakh crore this year",
+          "summary": "Net income and corporate tax receipts rose 12.16% as of 17 December. Refunds jumped 23.8%.",
+          "why_it_matters": "Strong tax collection gives the government more room to spend without borrowing more.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/direct-tax-collections-in-fy27-net-receipts-climb-12-16-to-19-07-lakh-crore-while-refunds-surge-238-11797741521888.html",
+          "source": "LiveMint Money",
+          "published": 1797742862
+        },
+        {
+          "title": "Micron posts record revenue but its shares fall",
+          "summary": "The US chip maker reported record quarterly revenue of $63.61 billion on AI chip demand. Shares dropped after it warned export controls and weaker consumer demand could hurt growth.",
+          "why_it_matters": "It shows investors are nervous about how long the AI boom can last.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
+          "source": "LiveMint Markets",
+          "published": 1797745948
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "Kohli and Gill hit centuries as India win ODI series against Sri Lanka",
+          "summary": "The two put on an unbroken 273-run stand to win the second match of three after India lost the first. It was Kohli's 57th ODI hundred.",
+          "why_it_matters": "A big win for India's batting core in a series they began by losing.",
+          "importance": 4,
+          "url": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797739852
+        },
+        {
+          "title": "Indian women beat South Africa to win ODI series",
+          "summary": "India's batters made 366, and Sayali Satghare took four early wickets to blow South Africa away.",
+          "why_it_matters": "A series win for the Indian women's team.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1797710959
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-20",
+  "generated_at": 1797747398,
+  "items_scanned": 141,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "ByteByteGo"
+  ]
+}
