@@ -1,0 +1,193 @@
+{
+  "headline": "Indian banks hit by cyberattacks, RBI orders automatic payouts for failed UPI payments, and a Christmas truce holds in Ukraine.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Bank of India and CSB Bank report cyberattacks",
+          "summary": "Bank of India paused fund transfers and adding new payees on its internet banking while it investigates a security breach. CSB Bank said some customer accounts had unauthorised transactions.",
+          "why_it_matters": "If you bank with either, expect disruption and check your statements.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+          "source": "The Hindu - National",
+          "published": 1798181175
+        },
+        {
+          "title": "Teen's death in Andhra Pradesh sparks Nipah virus fears",
+          "summary": "A teenager who returned from Hyderabad died, and people feared the Nipah virus, a dangerous infection. The state health department says no test has confirmed Nipah so far and asked people not to trust rumours.",
+          "why_it_matters": "It is a health scare in your home region, but nothing is confirmed yet.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/death-of-hyderabad-returned-teenager-sparks-fears-of-nipah-transmission-in-ap/article71853205.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798173965
+        },
+        {
+          "title": "Centre approves ₹10,287 crore to widen Hyderabad–Vijayawada highway",
+          "summary": "The Centre cleared the project to widen the highway linking Telangana and Andhra Pradesh. Telangana's roads minister says it will boost travel and trade between the two states.",
+          "why_it_matters": "It should make a heavily used road between the two states faster.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/centre-clears-10287-crore-project-to-widen-hyderabadvijayawada-highway/article71852343.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798123929
+        },
+        {
+          "title": "Madras High Court judge's President's rule warning causes row",
+          "summary": "A judge hearing a land encroachment case in Chennai said he might invoke Article 356, the rule allowing the Centre to take over a state, citing a breakdown of law and order in Tamil Nadu. The remark has become a major controversy.",
+          "why_it_matters": "It raises questions about how far courts should go in commenting on state governments.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
+          "source": "The Hindu - National",
+          "published": 1798182978
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Russia-Ukraine Christmas ceasefire largely holding",
+          "summary": "A 48-hour Christmas truce between Russia and Ukraine appears to be mostly holding, and the Pope prayed for peace. Troops near the front line say they remain on constant alert.",
+          "why_it_matters": "It is a rare pause in the war, but it is short.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798178200
+        },
+        {
+          "title": "Trump to sign bill limiting AI chip sales to China; Beijing threatens response",
+          "summary": "Trump says he will sign a bill curbing sales of AI chips to China. China's embassy accused the US of using trade as a weapon and warned of strong countermeasures.",
+          "why_it_matters": "It could reignite the US-China trade fight and affect tech and markets worldwide.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798174362
+        },
+        {
+          "title": "Trump orders review of US jobs shifted to offshore centres like India's",
+          "summary": "Trump asked his economic advisers to study, within 45 days, how many American jobs are moved abroad through global capability centres, the offshore offices of big companies. They must find which industries and jobs are hit most.",
+          "why_it_matters": "India's IT sector depends on such offshore work, so any crackdown could affect Indian tech jobs.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms",
+          "source": "ET Tech",
+          "published": 1798169067
+        },
+        {
+          "title": "Suicide bomb at funeral in Pakistan kills at least 19",
+          "summary": "The blast hit a funeral in Khyber Pakhtunkhwa province, and local media say the toll may rise.",
+          "why_it_matters": "It shows continued violence in a neighbouring country.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798126272
+        },
+        {
+          "title": "Peru landslide death toll rises to 64",
+          "summary": "This is the second landslide in two weeks after heavy rains linked to El Nino. Rescue work is continuing.",
+          "why_it_matters": "It is a major natural disaster with a rising toll.",
+          "importance": 3,
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798181702
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "RBI orders ₹100 a day for failed UPI and card payments not reversed on time",
+          "summary": "RBI, India's central bank, says customers must get ₹100 per day if failed UPI, ATM, IMPS or card transactions are not reversed within the set time. The money will be paid automatically without a complaint.",
+          "why_it_matters": "You no longer have to chase your bank when a payment fails and your money gets stuck.",
+          "importance": 4,
+          "url": "https://www.livemint.com/money/failed-upi-transactions-to-earn-customers-100-per-day-rbi-makes-automatic-compensation-mandatory-11798177431204.html",
+          "source": "LiveMint Money",
+          "published": 1798177691
+        },
+        {
+          "title": "EPFO changes: easier PF withdrawals and higher wage ceiling",
+          "summary": "Some provident fund changes are already in place, while others are approved but not yet notified. These include withdrawing up to 90% of the PF balance, a shorter wait for final settlement and a regular withdrawal option for retirees.",
+          "why_it_matters": "It affects how and when you can access your retirement savings.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/epfo-changes-2026-27-higher-wage-ceiling-easier-pf-withdrawals-and-proposed-swp-facility-explained-11798133743305.html",
+          "source": "LiveMint Money",
+          "published": 1798136278
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Quest Global files for ₹10,766 crore IPO",
+          "summary": "Carlyle-backed engineering services firm Quest Global filed draft papers with India's market regulator to raise up to ₹10,766 crore. The issue mixes new shares with sales by existing investors, and fresh money will repay loans and fund acquisitions.",
+          "why_it_matters": "It is one of the bigger IPOs in the pipeline, from a firm in your engineering field.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+          "source": "ET Markets",
+          "published": 1798137867
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Nvidia says it will build its own top AI models",
+          "summary": "Nvidia CEO Jensen Huang said the chip maker will now also be a company making frontier AI models, the most advanced kind.",
+          "why_it_matters": "The company that supplies AI chips is now competing with its own customers.",
+          "importance": 3,
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News (150+ pts)",
+          "published": 1798111989
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Dutch court bans Meta smart glasses sales in the Netherlands",
+          "summary": "An Amsterdam court said the glasses could be used to secretly record others, harming privacy on a large scale. Meta says it will appeal.",
+          "why_it_matters": "It could set a precedent for how wearable cameras are regulated in other countries.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/articleshow/137015212.cms",
+          "source": "ET Tech",
+          "published": 1798114446
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "India beat Sri Lanka as Kishan scores 82, winning another T20 series",
+          "summary": "Sri Lanka collapsed to 27 for 4 and never recovered. India have now gone seven years without losing a home T20 series.",
+          "why_it_matters": "It extends India's strong home record.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1798168917
+        },
+        {
+          "title": "Boxing Day Test: Australia bring back Cummins and Hazlewood",
+          "summary": "Australia trail New Zealand 1-0 in the four-match series and made four changes for the Melbourne Test. New Zealand are one win away from a rare series win in Australia.",
+          "why_it_matters": "It is a must-win match for Australia.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1798164972
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-25",
+  "generated_at": 1798184372,
+  "items_scanned": 153,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "CA Rachana Ranade"
+  ]
+}
