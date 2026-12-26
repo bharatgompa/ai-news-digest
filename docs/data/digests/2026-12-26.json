@@ -1,0 +1,182 @@
+{
+  "headline": "Russia hits Kyiv's water after a Christmas truce, US-Cuba and US-China tensions rise, and Indian markets close the year lower.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Search on after blast at illegal coal mine in Meghalaya",
+          "summary": "Rescue teams are looking for people feared trapped after a blast in a rat-hole coal mine, a narrow hand-dug pit. Police are checking reports that eight victims' bodies have reached villages in Assam.",
+          "why_it_matters": "It shows again the deadly risk of illegal mining.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
+          "source": "The Hindu - National",
+          "published": 1798266930
+        },
+        {
+          "title": "Rajasthan takes over 100 government websites offline over suspected ransomware",
+          "summary": "The state shut down websites of many departments after spotting an early sign of a ransomware attack, where hackers lock systems and demand money. The logs are being sent to CERT-In, India's cyber-security agency.",
+          "why_it_matters": "Government services that people rely on may be hard to reach until the systems are cleared.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+          "source": "Inc42",
+          "published": 1798192969
+        },
+        {
+          "title": "Tirumala darshan wait stretches to 48 hours",
+          "summary": "A huge crowd of devotees has pushed the wait for darshan, the temple viewing, to as long as 48 hours. The temple board has suspended VIP break darshan from December 27 to 29.",
+          "why_it_matters": "Anyone planning a Tirumala visit this week should expect very long queues.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798226223
+        },
+        {
+          "title": "Centre approves six-laning of 226 km of NH-65 in Telangana",
+          "summary": "The central government cleared widening a 226.30 km stretch of National Highway 65 to six lanes at a cost of about ₹10,287 crore. Telangana ministers called it a two-decade-old demand.",
+          "why_it_matters": "It should make the Hyderabad highway route faster and safer.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798245644
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Russian strikes leave much of Kyiv without water after Christmas truce ends",
+          "summary": "Kyiv's mayor says water was cut to the whole eastern part of the city and at least 11 people were injured. The attacks came as a Christmas truce ended.",
+          "why_it_matters": "The war is still hitting ordinary people's daily lives, even after a short pause.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798261152
+        },
+        {
+          "title": "US-Cuba tensions reach a new high",
+          "summary": "After a series of sanctions, President Trump has made escalating threats of military action against Cuba. A US warship has been seen near the Cuban coast.",
+          "why_it_matters": "A new military confrontation in the Americas could unsettle the world.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798210553
+        },
+        {
+          "title": "China warns of global economic chaos over new US chip law",
+          "summary": "China says the US law on chips could cause worldwide economic trouble. Trump himself said it would likely cause a large-scale trade war.",
+          "why_it_matters": "A trade war between the world's two biggest economies would hit prices, tech and markets everywhere.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798207280
+        },
+        {
+          "title": "At least 14 elderly people die in retirement home fire in Brazil",
+          "summary": "A fire at a care home in Santa Catarina state in southern Brazil killed at least 14 elderly residents. Others were rescued.",
+          "why_it_matters": "It is a major tragedy on Christmas week.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798262619
+        },
+        {
+          "title": "Ecuador landslides kill at least 17",
+          "summary": "Torrential rain caused landslides and floods in Esmeraldas province in the north. Rescuers are still searching for survivors during a national emergency over El Nino, a weather pattern that brings heavy rain.",
+          "why_it_matters": "Extreme weather keeps causing deadly disasters.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798257018
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Nifty slips below its recent range; experts see 25,000 as the next level",
+          "summary": "The Nifty, India's main stock index, fell out of its four-week range of 25,500 to 26,000. Analysts say it could drop to 25,000 in the short term.",
+          "why_it_matters": "A SIP investor should expect a bumpy start to next week.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
+          "source": "LiveMint Markets",
+          "published": 1798268227
+        },
+        {
+          "title": "Foreign investors sold ₹2 lakh crore of Indian shares in 2026 but put in nearly ₹94,000 crore elsewhere",
+          "summary": "Foreign investors sold about ₹2 trillion of shares on exchanges through December 24. They also invested ₹93,882 crore through new share sales and other routes.",
+          "why_it_matters": "It helps explain why the market has been weak this year even as money still came in.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+          "source": "LiveMint Markets",
+          "published": 1798245019
+        },
+        {
+          "title": "Emerging-market stocks rise as US-China trade truce is extended",
+          "summary": "An extension of the US-China trade truce lifted emerging-market stocks and currencies, with the index up 1%. China's yuan hit its highest level since July 2022.",
+          "why_it_matters": "Calmer US-China ties are good for markets like India's.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+          "source": "ET Markets",
+          "published": 1798254491
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "Five IPOs open Dec 28 to Jan 1, with nine listings",
+          "summary": "Three of the five are main-board issues: Oswal Cables, Shriram Food Industries and Transline Technologies. Nine companies are due to list on the stock exchanges.",
+          "why_it_matters": "It is the main IPO calendar for the last week of the year.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+          "source": "LiveMint Markets",
+          "published": 1798261378
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "SoftBank pauses plan to list its energy unit, which is key to its $500 billion data centre project",
+          "summary": "SoftBank has put on hold a share sale of SB Energy, the unit leading the build-out. A backstop of up to $105 billion from Nvidia depends on this unit's ability to raise money.",
+          "why_it_matters": "It shows that financing the huge AI data centre push is getting harder.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+          "source": "ET Tech",
+          "published": 1798256197
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "Boxing Day Test: Australia make four changes, rain limits day one",
+          "summary": "Australia brought in Weatherald, Cummins, Hazlewood and Murphy for a must-win Test. New Zealand chose to bowl, and only 29 overs were played because of rain.",
+          "why_it_matters": "It is a key match in a big Test series.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1568269.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1798190416
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-26",
+  "generated_at": 1798269373,
+  "items_scanned": 128,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "Fireship",
+    "ByteByteGo"
+  ]
+}
