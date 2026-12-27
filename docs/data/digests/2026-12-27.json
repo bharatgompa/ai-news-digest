@@ -1,0 +1,129 @@
+{
+  "headline": "Israel kills Hezbollah's top commander and Lebanon's fragile truce is shaken, while India mourns a deadly highway crash and watches Sheikh Hasina's planned return.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Ten killed as SUV carrying three families from Tirupati crashes on Bengaluru–Mysuru highway",
+          "summary": "An SUV carrying three families returning from a pilgrimage to Tirupati crashed on the Bengaluru–Mysuru highway in Karnataka. Ten people died.",
+          "why_it_matters": "Many families from Andhra Pradesh and Telangana make this pilgrimage by road, so the crash will hit close to home.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+          "source": "The Hindu - National",
+          "published": 1798354042
+        },
+        {
+          "title": "Sheikh Hasina to arrive in Kolkata on December 27, ahead of planned return to Bangladesh",
+          "summary": "Bangladesh's former leader Sheikh Hasina is due in Kolkata on December 27, a day before she plans to return home. India has stepped up border watch, and tension is rising in a Bangladeshi border town.",
+          "why_it_matters": "Her return could stir unrest in a neighbour that India shares a long border with.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+          "source": "The Hindu - National",
+          "published": 1798353185
+        },
+        {
+          "title": "Andhra Pradesh launches 'Sanjeevani' health cover for 5.3 crore people",
+          "summary": "The state health minister said 930 health vehicles will offer 42 medical tests free at people's doorsteps. About 2.45 lakh mothers will also get a baby kit every year.",
+          "why_it_matters": "It is a large health scheme that directly affects people across Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798321351
+        },
+        {
+          "title": "Skyroot starts building a large rocket factory near Tirupati",
+          "summary": "Rocket startup Skyroot Aerospace has begun work on a roughly 300-acre manufacturing and testing campus in Andhra Pradesh. It aims to build 40 rockets a year.",
+          "why_it_matters": "It brings high-tech jobs and investment to Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+          "source": "Inc42",
+          "published": 1798272879
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Israeli strike kills Hezbollah's top military commander near Beirut",
+          "summary": "Israel said it killed Bilal Abu Issa, Hezbollah's chief of staff, to remove an immediate threat. It is the biggest Israeli attack on the group in some time.",
+          "why_it_matters": "It could break Lebanon's fragile truce and push the region back toward wider fighting.",
+          "importance": 5,
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798341119
+        },
+        {
+          "title": "Beirut suspends all flights as Hezbollah supporters block roads",
+          "summary": "Protests blocked access to Beirut's airport and flights were halted, with Lebanon's national airline cancelling 36 flights. It is described as the worst standoff between Hezbollah and the government in years.",
+          "why_it_matters": "Lebanon is already under strain, and travel there is badly disrupted.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798326193
+        },
+        {
+          "title": "Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "summary": "Hundreds of demonstrators broke through barricades onto Tel Aviv's main highway, and police used stun grenades. Scores were injured.",
+          "why_it_matters": "It shows how divided Israel is at a tense moment in the region.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798332013
+        },
+        {
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "summary": "A crowd crush killed 21 people waiting for food and gifts. A day earlier, at least 19 people died in similar incidents in southern Nigeria.",
+          "why_it_matters": "It is a sharp sign of how desperate many people are for basic help.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798317916
+        },
+        {
+          "title": "Zelensky warns of 'massive' Russian strikes before the next ceasefire",
+          "summary": "Ukraine's president said Russia may launch big attacks ahead of a ceasefire. One person was killed and 13 injured in a strike on Kyiv.",
+          "why_it_matters": "It shows the Ukraine war is still hot even as ceasefire talks continue.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798290314
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Nifty ends the holiday-shortened week 448 points lower",
+          "summary": "The Nifty closed near its weekly low as it struggled to rise near record levels. Analysts see resistance around 25,750–26,000 and support near 25,000.",
+          "why_it_matters": "For long-term SIP investors, it is a reminder that the market has been flat this year, with the Nifty down about 2.3%.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+          "source": "ET Markets",
+          "published": 1798277864
+        },
+        {
+          "title": "Lenders ask RBI for two more years to let gold loan borrowers repay",
+          "summary": "As gold prices fall, lenders are demanding extra money from borrowers. Lenders have asked RBI, India's central bank, to let borrowers pay part of the amount and get up to two more years.",
+          "why_it_matters": "It could ease pressure on families who borrowed against gold.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html",
+          "source": "LiveMint Money",
+          "published": 1798298221
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-27",
+  "generated_at": 1798355501,
+  "items_scanned": 144,
+  "failed_sources": [
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "ByteByteGo"
+  ]
+}
