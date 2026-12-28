@@ -1,0 +1,180 @@
+{
+  "headline": "The US says it struck Cuba, Sheikh Hasina was turned back at Bangladesh's border, and Indian shares and the rupee ended 2026 under pressure from high oil prices and inflation.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Sheikh Hasina turned away at Bangladesh border after trying to return",
+          "summary": "Bangladesh's former Prime Minister Sheikh Hasina, who fled to India two years ago, tried to go back home but was denied entry. She says she will return to New Delhi and announce a new date.",
+          "why_it_matters": "It adds strain to India's relationship with its neighbour Bangladesh, which has been tense since she took refuge here.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+          "source": "The Hindu - National",
+          "published": 1798443879
+        },
+        {
+          "title": "Axis Bank and Bank of India report cyberattacks; Bank of India pauses some digital services",
+          "summary": "Axis Bank disclosed a cyber security incident, joining other Indian banks that have reported attacks in recent weeks. Bank of India has reported three incidents this month and paused fund transfers and adding new payees on its digital platforms.",
+          "why_it_matters": "If you bank with these lenders, expect some disruption and watch your accounts closely.",
+          "importance": 4,
+          "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+          "source": "Inc42",
+          "published": 1798436435
+        },
+        {
+          "title": "Rajya Sabha passes extra spending of over ₹1.1 lakh crore",
+          "summary": "Parliament's upper house cleared a bill letting the government spend an extra ₹1,10,426 crore in 2026-27, including ₹21,700 crore for fertilizer subsidies. The Finance Minister also defended the corporate tax cut.",
+          "why_it_matters": "It shows how much more the government is spending than planned, with fertilizer costs a big part.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+          "source": "The Hindu - National",
+          "published": 1798442899
+        },
+        {
+          "title": "Andhra Pradesh teen from Palnadu tests negative for Nipah virus",
+          "summary": "Tests at the National Institute of Virology found the 17-year-old does not have the Nipah virus, the state Health Minister said.",
+          "why_it_matters": "It removes a health scare in Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798432123
+        },
+        {
+          "title": "Six young cricketers killed in road accident in Kurnool",
+          "summary": "The players from Nandikotkur were returning home with a trophy from a tournament in Karnataka when their vehicle met with an accident. PM Modi and Chief Minister Chandrababu Naidu expressed condolences.",
+          "why_it_matters": "It is a tragic loss for a small Andhra Pradesh community.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798439456
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Trump says US struck military sites in Cuba's capital Havana",
+          "summary": "The US president said an attack destroyed a military facility and a naval shipyard in Havana. It follows days of talk that Washington might take military action against Cuba.",
+          "why_it_matters": "A US attack on a Caribbean neighbour is a major escalation that could widen into a larger conflict.",
+          "importance": 5,
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798442066
+        },
+        {
+          "title": "Trump won't sign bill limiting AI chip sales to China but will let it become law",
+          "summary": "The bill puts tight limits on exports of advanced AI chips to China. Trump said it would harm US-China relations but he will not block it.",
+          "why_it_matters": "It affects chip makers like Nvidia and has already pushed Asian stock markets and gold down.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798441623
+        },
+        {
+          "title": "Israel strikes Hezbollah as Lebanon tensions continue",
+          "summary": "A funeral was held for a Hezbollah commander killed in what is the biggest Israeli attack on the group since Gadi Eisenkot became prime minister this month. Another Israeli air strike hit a building in eastern Lebanon.",
+          "why_it_matters": "The fighting shows no sign of calming under Israel's new government.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798393870
+        },
+        {
+          "title": "Ukraine says it hit Russia using only its own ballistic and cruise missiles",
+          "summary": "President Zelensky said Ukraine has now put its home-made ballistic missiles into use before the end of the year.",
+          "why_it_matters": "It shows Ukraine relying less on weapons supplied by other countries.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798412752
+        },
+        {
+          "title": "Record Himalayan snow and rain kills at least 12",
+          "summary": "Heavy snow and rain in the Himalayan region have caused at least 12 deaths in two days, and experts link it to El Niño. There is a growing risk of avalanches and landslides.",
+          "why_it_matters": "It already disrupted the Vaishno Devi pilgrimage in Jammu and Kashmir for three days.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798411074
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Indian shares end 2026 at risk of breaking a decade of yearly gains",
+          "summary": "Indian stocks fell in December on worries about software exporters and a strong dollar. The Nifty needs to gain more than 3% before year-end to avoid a losing year.",
+          "why_it_matters": "It affects the returns on your SIPs and index funds for the year.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+          "source": "ET Markets",
+          "published": 1798425301
+        },
+        {
+          "title": "Inflation hit 6.17% in November, and RBI raised its key rate to 6%",
+          "summary": "Food inflation reached 9.04%, squeezing household budgets. The Reserve Bank of India raised its policy rate to 6%, making loans costlier.",
+          "why_it_matters": "Higher prices and loan costs hit your budget, and few investments beat inflation this year.",
+          "importance": 4,
+          "url": "https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html",
+          "source": "LiveMint Money",
+          "published": 1798430039
+        },
+        {
+          "title": "Rupee slips to 93.10 against the dollar with oil above $90",
+          "summary": "The rupee fell nine paise in early trade on a stronger dollar and weaker shares. Oil is near $90.84 a barrel and India's foreign exchange reserves stand at $702 billion.",
+          "why_it_matters": "A weak rupee and costly oil can push up prices of imports and fuel.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+          "source": "ET Markets",
+          "published": 1798432826
+        },
+        {
+          "title": "Gold falls as markets expect a US interest rate hike",
+          "summary": "Gold has fallen for three weeks and is down over 16% this year, close to its worst annual loss since 2013. Markets see an 85% chance the US Federal Reserve raises rates in January.",
+          "why_it_matters": "It affects the value of gold holdings and shows how US rates ripple into India.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+          "source": "ET Markets",
+          "published": 1798423911
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "India's IPOs raised a record ₹1.97 lakh crore in 2026",
+          "summary": "138 IPOs raised the money, with Jio Platforms and NSE together accounting for ₹52,782 crore. The average gain on listing was 14.25%, and ₹3.56 lakh crore more is in the pipeline for 2027.",
+          "why_it_matters": "It shows how busy the market for new listings has been and what to expect next year.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+          "source": "ET Markets",
+          "published": 1798436855
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Trump camp warns chip export bill could lead to attack on Taiwan",
+          "summary": "A message sent on Trump's behalf told Republican lawmakers the new chip export limits could end up in \"World War III\". He still let the bill go ahead without his signature.",
+          "why_it_matters": "It shows how AI chips have become a central issue in US-China tensions.",
+          "importance": 3,
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source": "TechCrunch AI",
+          "published": 1798409700
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-28",
+  "generated_at": 1798445111,
+  "items_scanned": 136,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
