@@ -1,0 +1,174 @@
+{
+  "headline": "The US strikes Cuba and ships come under attack near the Strait of Hormuz, while India passes GST changes and new US chip export curbs take effect on January 1.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Parliament passes GST changes: officials lose arrest powers, some offences no longer crimes",
+          "summary": "Parliament passed amendments to the GST (goods and services tax) law. Tax officials' powers to arrest have been scrapped and some offences have been decriminalised.",
+          "why_it_matters": "It should make life easier for small businesses that worry about harsh action over tax mistakes.",
+          "importance": 4,
+          "url": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/",
+          "source": "Indian Express - India",
+          "published": 1798506551
+        },
+        {
+          "title": "Telangana has removed 74.5 lakh voters in voter list revision, but no one has been told why",
+          "summary": "As part of the SIR (special revision of voter lists), 74,49,957 voters were removed from Telangana's rolls. None have been given the written orders explaining the reasons, which they would need in order to appeal.",
+          "why_it_matters": "People removed may lose their vote without a clear way to challenge it.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798517008
+        },
+        {
+          "title": "Sailor killed as drone hits ship carrying 17 Indian seafarers near UAE",
+          "summary": "A drone struck a vessel with 17 Indian crew members on board near the UAE, and one sailor was killed.",
+          "why_it_matters": "Indian seafarers are being caught up in the Gulf conflict.",
+          "importance": 4,
+          "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/",
+          "source": "Indian Express - India",
+          "published": 1798518631
+        },
+        {
+          "title": "Telangana CM says two more Kaleshwaram-linked reservoirs have structural defects",
+          "summary": "Chief Minister Revanth Reddy told the Assembly that Mallannasagar and Kondapochammasagar reservoirs were built against technical norms. He cited reports from national agencies and expert committees.",
+          "why_it_matters": "It adds to the political fight over a huge, costly irrigation project in Telangana.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/mallannasagar-kondapochammasagar-too-have-structural-defects-chief-minister-tells-assembly/article71866160.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798480200
+        },
+        {
+          "title": "Bangladesh summons Indian envoy after Hasina's attempt to enter the country",
+          "summary": "Dhaka called in India's High Commissioner a day after former PM Sheikh Hasina tried to return to Bangladesh. The episode is straining ties between the two countries.",
+          "why_it_matters": "A tense relationship with a key neighbour affects trade and border security.",
+          "importance": 3,
+          "url": "https://indianexpress.com/article/india/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-failed-border-crossing-attempt-11025156/",
+          "source": "Indian Express - India",
+          "published": 1798522921
+        },
+        {
+          "title": "Telangana police say Left-wing extremism has ended in the state; overall crime up 3.14%",
+          "summary": "Telangana's 2026 crime report says murders fell 8.1%, but rape, kidnapping, crimes against women and drug cases rose. Cyber fraud losses fell and police recovered more money.",
+          "why_it_matters": "It gives a picture of safety in the reader's home state.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece",
+          "source": "The Hindu - National",
+          "published": 1798532052
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "US strikes a Cuban naval facility near Havana; thousands march in protest",
+          "summary": "Trump says the US hit a naval facility in Havana, saying Cuba's drones and weapons were a threat. Thousands marched in Havana, protests were held worldwide, and Democrats in the US are pushing to limit his war powers.",
+          "why_it_matters": "It is a major escalation in the Americas, and some analysts doubt Cuba could actually threaten the US.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798521533
+        },
+        {
+          "title": "Ships hit near Strait of Hormuz as Iran war continues",
+          "summary": "A Qatari gas carrier, Bu Samra, was struck by unidentified objects in the Strait of Hormuz, with no crew hurt. Iran's foreign minister called the US a major threat to world peace.",
+          "why_it_matters": "The Strait is a key route for the world's oil and gas, so attacks there push up fuel prices.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798523100
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "summary": "After a call with Finland's president, Putin said a technical error caused the missile to enter Finland's airspace.",
+          "why_it_matters": "Such incidents near NATO countries raise the risk of a wider conflict in Europe.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798488197
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Rupee slips to 93.63 per dollar as oil prices rise",
+          "summary": "The rupee fell five paise against the US dollar, after a 57-paise drop on Monday. Brent crude oil is at $91.33 a barrel, and November factory output growth slowed to 2.8%.",
+          "why_it_matters": "A weaker rupee and costlier oil can push up prices of fuel and imported goods.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
+          "source": "ET Markets",
+          "published": 1798519025
+        },
+        {
+          "title": "Government plans to raise foreign ownership limit in public sector banks",
+          "summary": "The limit on foreign investment in public sector banks is now 20% and the government plans to raise it. Brokerage Jefferies sees up to 22% upside in shares of banks like SBI, PNB and Bank of Baroda.",
+          "why_it_matters": "More foreign money could change how state-run bank shares trade, which matters to index fund holders.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+          "source": "LiveMint Markets",
+          "published": 1798531016
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Tougher US curbs on AI chip exports to China become law on January 1",
+          "summary": "Both houses of Congress passed the bill by large margins. Trump called it misguided and would not sign it but will let it become law, adding tracking of advanced chips and limits on chipmaking equipment exports to China.",
+          "why_it_matters": "It could disrupt the global AI chip supply and hit tech company stocks.",
+          "importance": 4,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge AI",
+          "published": 1798470790
+        },
+        {
+          "title": "Developers react to Claude Desktop's hidden device check",
+          "summary": "Anthropic said it is removing a fraud-prevention test from Claude after users found a hidden check running on their computers. The 'Time to DeClaude' site and the tool for checking it drew huge discussion on Hacker News.",
+          "why_it_matters": "It shows how quickly trust in AI tools can break when software does something users were not told about.",
+          "importance": 3,
+          "url": "https://de-claude.net/",
+          "source": "Hacker News (150+ pts)",
+          "published": 1798490167
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "Indian startups shift hiring from headcount to skills as AI use grows",
+          "summary": "Inc42 data says 54% of startup founders used AI to cut some work. Startups are expected to hire fewer people but look for specific skills in 2027.",
+          "why_it_matters": "It is a signal for anyone planning a job switch next year.",
+          "importance": 3,
+          "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+          "source": "Inc42",
+          "published": 1798459512
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "New Zealand close in on a Test series win over Australia",
+          "summary": "Tom Blundell scored his second century of the series and New Zealand lead by 118. Australia were 87 runs ahead at the end of the fourth day's play.",
+          "why_it_matters": "A series win in Australia would be rare for New Zealand.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1798443194
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-29",
+  "generated_at": 1798532358,
+  "items_scanned": 159,
+  "failed_sources": []
+}
