@@ -1,0 +1,159 @@
+{
+  "headline": "US strikes on Cuba rattle allies, Google says hackers stole AI code, and Telangana pushes back on delimitation.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Telangana passes resolution against redrawing of parliamentary seats",
+          "summary": "Telangana Chief Minister Revanth Reddy moved a resolution opposing the Centre's delimitation, the redrawing of constituency boundaries. He fears it will create unfair gaps between states.",
+          "why_it_matters": "Seat redrawing could change how much say southern states like Telangana and Andhra Pradesh have in Parliament.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798610313
+        },
+        {
+          "title": "Andhra Pradesh police declare the state Maoist-free",
+          "summary": "Police say 92 Maoists were killed and 73 arrested in 2026, while 134 gave up arms. This comes ahead of the Centre's March 31, 2026 deadline to end Left Wing Extremism.",
+          "why_it_matters": "It marks a major security milestone for Andhra Pradesh.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/police-declare-andhra-pradesh-a-maoist-free-state-in-2026/article71865782.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798555307
+        },
+        {
+          "title": "Pavan Kapoor takes charge as India's new Foreign Secretary",
+          "summary": "He replaces Vikram Misri as the top civil servant in the foreign ministry. He was previously deputy national security adviser.",
+          "why_it_matters": "The Foreign Secretary shapes how India handles its relations with other countries.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece",
+          "source": "The Hindu - National",
+          "published": 1798616534
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "US strikes Cuba; Trump claims talks, Cuba denies them",
+          "summary": "Trump says Secretary of State Marco Rubio is talking to Cuban leaders daily after US strikes, including one on a Havana shipyard. Cuba denies any talks and rejects claims it was building offensive weapons.",
+          "why_it_matters": "A new US military conflict in the Caribbean could shake global politics and oil prices.",
+          "importance": 5,
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798608600
+        },
+        {
+          "title": "Cuba strikes open a gap between the US and its European allies",
+          "summary": "An emergency UN meeting on the strikes showed European countries distancing themselves from Washington.",
+          "why_it_matters": "Splits among Western allies change how the world responds to crises.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798594391
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Indian investors hunt for new winners as old blue-chips fade",
+          "summary": "Pharma, AI-linked hardware and stock exchanges did best in 2026, while IT, infrastructure and Reliance struggled. The Nifty 50 may end a decade-long run of yearly gains.",
+          "why_it_matters": "If you hold an index fund, this could mean the first down year for the Nifty in about ten years.",
+          "importance": 4,
+          "url": "https://www.livemint.com/market/stock-market-news/india-stock-market-winners-losers-in-2026-11798612225566.html",
+          "source": "LiveMint Markets",
+          "published": 1798613032
+        },
+        {
+          "title": "Gold is down 36% from its January record",
+          "summary": "Gold has fallen over 17% in 2026 as interest rates rose, and traders expect a US rate hike in January. The dollar is near a 22-month high ahead of US Federal Reserve meeting minutes.",
+          "why_it_matters": "A stronger dollar and higher global rates can weigh on gold and on Indian markets.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.html",
+          "source": "LiveMint Markets",
+          "published": 1798611910
+        },
+        {
+          "title": "New money rules start on 1 January 2027",
+          "summary": "Changes include WhatsApp SIM binding, revised bank SMS alerts, cyber fraud compensation and limits on recovery agents. They also bring more transparency in online shopping discounts.",
+          "why_it_matters": "They affect how you use UPI, banking and online shopping from next week.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/whatsapp-sim-binding-upi-alerts-cyber-fraud-compensation-online-shopping-8-new-money-rules-from-1-january-2027-11798606118131.html",
+          "source": "LiveMint Money",
+          "published": 1798612970
+        },
+        {
+          "title": "Small savings rates for Jan-Mar due by 31 December",
+          "summary": "The Finance Ministry is expected to announce interest rates for PPF, NSC, Sukanya Samriddhi and other post office schemes for the next quarter.",
+          "why_it_matters": "These rates decide what safe savings schemes pay you.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/small-savings-scheme-interest-rates-jan-mar-2027-will-finance-ministry-announce-ppf-scss-nsc-rates-by-31-december-11798611932498.html",
+          "source": "LiveMint Money",
+          "published": 1798615411
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "MoveInSync files papers for an IPO",
+          "summary": "The Bengaluru employee-commute software firm, backed by Nexus Venture Partners and Qualcomm, plans to raise Rs 320 crore through new shares. Promoters and existing shareholders would also sell up to 2.85 crore shares.",
+          "why_it_matters": "It adds to the pipeline of Indian tech IPOs.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms",
+          "source": "ET Tech",
+          "published": 1798615422
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Google says hackers stole code from its Gemini AI models",
+          "summary": "The company says the theft happened in a Christmas hack. People are asking for more detail on what exactly was taken.",
+          "why_it_matters": "It shows how valuable AI technology has become as a hacking target.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798602225
+        },
+        {
+          "title": "Meta's AI chief apologises after leaked private remarks",
+          "summary": "Alexandr Wang called humans \"stupid\" and used an offensive slur at a private event, and said AI would outrun human abilities. He has apologised, saying The New York Times took the remarks out of context.",
+          "why_it_matters": "It shows what some AI leaders say privately about jobs and a future where people may not need to work.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge AI",
+          "published": 1798584281
+        },
+        {
+          "title": "Anthropic removes Claude Desktop feature that silently scanned devices",
+          "summary": "A developer found a hidden module in the Claude Desktop app running 153 system queries on his PC. Anthropic removed it after users called it spyware.",
+          "why_it_matters": "It raises questions about what AI apps collect from your computer.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "The Verge AI",
+          "published": 1798542689
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-30",
+  "generated_at": 1798617235,
+  "items_scanned": 156,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "Fireship",
+    "ByteByteGo"
+  ]
+}
