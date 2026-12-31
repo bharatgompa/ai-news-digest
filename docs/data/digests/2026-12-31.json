@@ -1,0 +1,196 @@
+{
+  "headline": "Deadly Kashmir snowfall and a US strike on Cuba dominate, while rising rate fears hit bonds and the rupee and Google's AI code theft grabs tech attention.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Heaviest snowfall in decades kills at least 25 in Kashmir",
+          "summary": "Avalanches killed at least 21 people, including 4 Indian army soldiers, and a boulder hitting a car killed 4 more. A massive avalanche hit Gurez in Bandipora district, and the chief minister says he is monitoring the situation.",
+          "why_it_matters": "It is one of the deadliest weather events in the region in years and rescue work is still ongoing.",
+          "importance": 4,
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798703208
+        },
+        {
+          "title": "Telangana CM offers High Court judge probe into egg donation racket",
+          "summary": "Chief Minister Revanth Reddy offered an inquiry by a sitting High Court judge into everyone's role in the human egg donation racket. Separately, the Telangana High Court will give its order on a plea for protection from arrest by Shailima, a shareholder in the accused company.",
+          "why_it_matters": "It is a big political and health controversy in Telangana, with BRS leader KTR denying any involvement.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798652800
+        },
+        {
+          "title": "Andhra student found dead in JNU hostel room",
+          "summary": "A third-year B.Tech student named Ravi was found dead with a head injury in a JNU hostel in Delhi. Police are investigating and no weapon has been found.",
+          "why_it_matters": "The victim is from Andhra Pradesh and the death has led to protests and demands for a time-bound inquiry.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798700588
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Cuba defiant after US military strike on a Havana shipyard",
+          "summary": "Cuba's president said the country will not kneel before the US, two days after the US military attacked a shipyard in Havana. Analysts in the US say the attack puts political pressure on potential 2028 Republican candidates.",
+          "why_it_matters": "A US military strike on Cuba is a major escalation that has already unsettled global markets.",
+          "importance": 4,
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798647132
+        },
+        {
+          "title": "Trump signs law banning Chinese cars from the US",
+          "summary": "The law bans Chinese cars from the US market, citing national security and jobs. It is one of Washington's biggest car industry actions in decades.",
+          "why_it_matters": "It deepens the US-China trade fight and could affect global carmakers.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798701623
+        },
+        {
+          "title": "Russia-Ukraine new year ceasefire appears to be holding",
+          "summary": "A truce between the two countries is due to last until the evening of 1 January. It follows deadly strikes from both sides.",
+          "why_it_matters": "Even a short pause in the war is rare and worth watching for whether it leads anywhere.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798699782
+        },
+        {
+          "title": "California's Rose Parade postponed for the first time in 137 years",
+          "summary": "A relentless storm forced organisers to halt the New Year's Day parade because of weather for the first time ever.",
+          "why_it_matters": "It shows how severe the California storm is.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798683596
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Indian bonds end their worst year in four as US rate hike fears grow",
+          "summary": "Indian government bond yields rose after US Federal Reserve minutes hinted at rate hikes. The 10-year yield is about 7.3%, up 0.7 percentage points in 2026 because of inflation, high oil prices and tighter policy.",
+          "why_it_matters": "Higher interest rates affect loan costs and bond fund returns.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+          "source": "ET Markets",
+          "published": 1798695878
+        },
+        {
+          "title": "Rupee slips to 93.85 per US dollar",
+          "summary": "The rupee fell 14 paise in early trade as the dollar strengthened and Brent crude oil rose 3% to $87 a barrel. Foreign investors also sold Indian shares worth about ₹369 crore on Wednesday.",
+          "why_it_matters": "A weaker rupee makes imports, fuel and foreign travel costlier.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+          "source": "ET Markets",
+          "published": 1798690882
+        },
+        {
+          "title": "India's household debt hits 45.9% of GDP, RBI warns",
+          "summary": "Household debt reached 45.9% of the economy in March 2026. RBI, India's central bank, flagged risks from unsecured loans and people holding multiple personal loans, especially lower-income borrowers.",
+          "why_it_matters": "It warns of growing strain on families' ability to repay loans.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/indias-household-debt-climbs-to-45-9-of-gdp-rbi-warns-of-multiple-loans-and-pressure-on-borrowers-repayment-capacity-11798684613160.html",
+          "source": "LiveMint Money",
+          "published": 1798685560
+        }
+      ]
+    },
+    {
+      "title": "IPOs",
+      "stories": [
+        {
+          "title": "MoveInSync files draft papers for IPO",
+          "summary": "The Nexus and Bessemer-backed company filed draft papers for an IPO, when a company first sells shares to the public. It combines new shares with an offer for sale, and money raised will go to debt repayment and acquisitions.",
+          "why_it_matters": "It adds to the pipeline of Indian tech firms heading to the stock market.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms",
+          "source": "ET Tech",
+          "published": 1798615422
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "FBI investigates theft of Google's Gemini AI code",
+          "summary": "The FBI is reportedly probing a cyberattack on December 24-25 that stole code from two newly released Gemini 4 models. Anthropic also reported unsuccessful hacking attempts around the same time.",
+          "why_it_matters": "It is reportedly the first disclosed theft of AI technology from a major Silicon Valley firm.",
+          "importance": 4,
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge AI",
+          "published": 1798640927
+        },
+        {
+          "title": "Meta AI chief apologises for slur in leaked audio",
+          "summary": "Alexandr Wang apologised for using a slur and calling humans 'stupid' in leaked audio, saying his words were taken out of context. Meta's shares fell 2.3%.",
+          "why_it_matters": "It raises questions about the leadership of one of the biggest AI efforts.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798644739
+        }
+      ]
+    },
+    {
+      "title": "Tech Industry & Jobs",
+      "stories": [
+        {
+          "title": "IBM ends US visa sponsorship for most consulting jobs",
+          "summary": "IBM is stopping visa and green card sponsorship for most positions in its US consulting division.",
+          "why_it_matters": "It reduces a route to US jobs for foreign workers, including Indians.",
+          "importance": 3,
+          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+          "source": "Hacker News (150+ pts)",
+          "published": 1798653153
+        },
+        {
+          "title": "Indian startup funding reaches four-year high of $11.1 billion in 2026",
+          "summary": "Funding rose 8% from $10.2 billion in 2025. Fintech and AI together took nearly 40%, and fintech funding stayed flat at $2.2 billion with fewer deals.",
+          "why_it_matters": "It signals the startup hiring and funding climate for tech workers.",
+          "importance": 3,
+          "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+          "source": "Inc42",
+          "published": 1798628086
+        }
+      ]
+    },
+    {
+      "title": "Cricket",
+      "stories": [
+        {
+          "title": "South Africa beat India in the T20 series decider",
+          "summary": "South Africa restricted India to 134 and won, led by Sekhukhune, Wolvaardt and Luus, whose 96-run stand sealed it.",
+          "why_it_matters": "It decided the series result against India.",
+          "importance": 3,
+          "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+          "source": "ESPNcricinfo",
+          "published": 1798658667
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-31",
+  "generated_at": 1798703815,
+  "items_scanned": 153,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "Fireship",
+    "ByteByteGo"
+  ]
+}
