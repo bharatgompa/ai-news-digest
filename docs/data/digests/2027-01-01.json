@@ -1,0 +1,116 @@
+{
+  "headline": "A deadly avalanche hits Kashmir, US-Iran tensions push oil up and weaken the rupee, and Trump escalates trade and military moves.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "Over 30 dead, dozens missing after avalanche buries Kashmir village",
+          "summary": "An avalanche buried a remote village in Gurez valley in Jammu and Kashmir, killing more than 30 people. Army teams trekked 10 hours to reach the village and have rescued 107, while at least 26 are still missing.",
+          "why_it_matters": "The toll may rise, and avalanche warnings are out for 12 districts in the region.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798789849
+        },
+        {
+          "title": "Assam to bring in Uniform Civil Code in 2027",
+          "summary": "Assam's chief minister Himanta Biswa Sarma said the state will implement the Uniform Civil Code, one common set of personal laws for all communities, after the President approved the law. Assam will be the third state to do so.",
+          "why_it_matters": "It is a major shift in how marriage and family law work, and it shows the idea spreading state by state.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+          "source": "The Hindu - National",
+          "published": 1798789207
+        },
+        {
+          "title": "Justice Tapabrata Chakraborty named Telangana High Court Chief Justice",
+          "summary": "Justice Tapabrata Chakraborty has been appointed Chief Justice of the Telangana High Court.",
+          "why_it_matters": "He will head the top court for Telangana state.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798732673
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "Iran warns it is ready as Trump reportedly weighs major strikes",
+          "summary": "Iran said it is 'locked and loaded' after reports that Trump discussed resuming major combat operations. Oil prices jumped more than 6% on the news.",
+          "why_it_matters": "Higher oil prices raise costs for India, which imports most of its fuel.",
+          "importance": 5,
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798720397
+        },
+        {
+          "title": "Trump raises car tariffs on Canada",
+          "summary": "Trump increased US taxes on cars coming from Canada, escalating the trade war between the two neighbours. Experts say it could disrupt North America's car industry.",
+          "why_it_matters": "Trade fights like this can push up prices and shake global markets.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798776627
+        },
+        {
+          "title": "Trump signs law banning Chinese cars from US market",
+          "summary": "Trump signed a law that bars Chinese-made cars from the US market, citing national security and jobs. It is one of the biggest car-industry actions by Washington in decades.",
+          "why_it_matters": "It deepens the US-China trade split and affects global carmakers.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798701623
+        },
+        {
+          "title": "Russia and Ukraine swap prisoners as New Year truce largely holds",
+          "summary": "A 48-hour ceasefire is mostly holding, though both sides claim violations and Ukraine says three people died on day one. The two countries also exchanged more prisoners.",
+          "why_it_matters": "It is a rare pause in the war, though it is short.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798748131
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Rupee falls to 93.90 per dollar as oil jumps on Iran fears",
+          "summary": "The rupee lost 44 paise to 93.90 against the US dollar on the first trading day of 2027. Oil prices rose on reports of possible strikes on Iran, and Indian stock indexes fell early.",
+          "why_it_matters": "A weaker rupee and costlier oil can push up import costs and prices at home.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
+          "source": "ET Markets",
+          "published": 1798778438
+        },
+        {
+          "title": "Small savings rates unchanged for January-March",
+          "summary": "The government kept rates the same: PPF at 7.1%, and Sukanya Samriddhi and senior citizens' savings scheme at 8.2%.",
+          "why_it_matters": "Your PPF and post office returns stay steady for the next three months.",
+          "importance": 3,
+          "url": "https://www.livemint.com/money/personal-finance/small-savings-rates-january-march-2027-ppf-stays-at-7-1-scss-and-sukanya-samriddhi-offer-8-2-returns-to-investors-11798785998557.html",
+          "source": "LiveMint Money",
+          "published": 1798786988
+        },
+        {
+          "title": "Nifty fell 3% in 2026 while total market value of NSE-listed companies rose 6%",
+          "summary": "The Nifty 50 index dropped 3.1% in 2026, yet the combined value of NSE-listed companies rose about 6% to ₹501 lakh crore.",
+          "why_it_matters": "It is a useful look back at a flat-to-weak year for index fund investors.",
+          "importance": 3,
+          "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
+          "source": "LiveMint Markets",
+          "published": 1798782995
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-01",
+  "generated_at": 1798791301,
+  "items_scanned": 135,
+  "failed_sources": [
+    "Indian Express - India"
+  ]
+}
