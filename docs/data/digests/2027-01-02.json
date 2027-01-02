@@ -1,0 +1,136 @@
+{
+  "headline": "US and Israel strike Iran again, pushing oil above $90 and rattling Indian markets, while a deadly road crash hits Andhra Pradesh.",
+  "sections": [
+    {
+      "title": "India",
+      "stories": [
+        {
+          "title": "PM Modi worried about Indians in West Asia as attacks resume",
+          "summary": "Prime Minister Modi said the safety of Indian citizens in the region, including sailors, is the government's top priority. He will chair a cabinet committee meeting on the situation.",
+          "why_it_matters": "Millions of Indians live and work in the Gulf, and flights and jobs there could be affected.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+          "source": "The Hindu - National",
+          "published": 1798874971
+        },
+        {
+          "title": "Seven burnt alive after lorry hits cars in Sri Sathya Sai district, Andhra Pradesh",
+          "summary": "A container lorry that entered the highway from the wrong direction rammed two cars and a bike, and seven people died in the fire. They were returning from the Sabarimala pilgrimage, and five were from Karimnagar in Telangana.",
+          "why_it_matters": "It is a major tragedy touching both Telugu states on a busy highway.",
+          "importance": 4,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece",
+          "source": "The Hindu - Andhra Pradesh",
+          "published": 1798821522
+        },
+        {
+          "title": "Air India, IndiGo and others disrupt international flights over West Asia conflict",
+          "summary": "Air India, Air India Express and IndiGo said some flights to and from the Gulf may be delayed, rerouted or cancelled. Air India Express flies many routes to Gulf countries.",
+          "why_it_matters": "If you or family are travelling to the Gulf, check your flight status first.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+          "source": "The Hindu - National",
+          "published": 1798871265
+        },
+        {
+          "title": "Army steps up rescue in avalanche-hit Gurez Valley, Kashmir",
+          "summary": "Ten people are still missing at three locations, and a National Disaster Response Force team is being sent in. Villagers told the BBC they dug for survivors for days because roads and phone networks were down.",
+          "why_it_matters": "It shows how cut off remote mountain areas become in disasters.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+          "source": "The Hindu - National",
+          "published": 1798871374
+        },
+        {
+          "title": "Telangana High Court sets rules for AI use in government work",
+          "summary": "The court said AI cannot sign or issue official orders on behalf of an officer without independent human checking. It laid down steps that authorities must follow when using AI.",
+          "why_it_matters": "It is an early Indian court ruling on how far AI can be trusted in official decisions.",
+          "importance": 3,
+          "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+          "source": "The Hindu - Telangana",
+          "published": 1798831375
+        },
+        {
+          "title": "Minister says big tech firms could face criminal action over online harm",
+          "summary": "IT Minister Ashwini Vaishnaw said citizen safety online must come before profits. He said tech giants could face criminal and financial consequences.",
+          "why_it_matters": "It signals tougher rules for social media and tech platforms in India.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/tech/technology/big-tech-platforms-could-face-criminal-and-financial-consequences-over-online-harm-ashwini-vaishnaw/articleshow/137241803.cms",
+          "source": "ET Tech",
+          "published": 1798873253
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "title": "US and Israel launch fresh strikes on Iran, targeting its leadership",
+          "summary": "The strikes reportedly targeted Iran's supreme leader, and Saeed Jalili, a former nuclear negotiator, was killed. Iran fired missiles back and Gulf states are bracing for attacks.",
+          "why_it_matters": "A wider war in the Gulf would hit oil prices, Indian jobs abroad and travel.",
+          "importance": 5,
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+          "source": "Al Jazeera",
+          "published": 1798861927
+        },
+        {
+          "title": "Trump's Iran and Cuba strikes set up a fight with Congress",
+          "summary": "The US has also struck military sites in Cuba, just days before Democrats take control of Congress. Democrats plan impeachment articles and may try to block war funding.",
+          "why_it_matters": "It shows the war could face serious political limits inside the US.",
+          "importance": 3,
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "published": 1798860533
+        }
+      ]
+    },
+    {
+      "title": "Markets & Money",
+      "stories": [
+        {
+          "title": "Oil jumps as Iran conflict flares again",
+          "summary": "US oil futures rose nearly 8% over the weekend after the strikes, and Brent crude is above $90 a barrel. Traders fear damage to Gulf energy supplies and shipping.",
+          "why_it_matters": "India imports most of its oil, so higher prices can mean costlier fuel and higher inflation.",
+          "importance": 4,
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+          "source": "ET Markets",
+          "published": 1798871406
+        },
+        {
+          "title": "Indian government bond yields rise to a two-month high",
+          "summary": "The benchmark yield climbed to 7.34% as US rates and oil prices rose. Higher oil revives worries about inflation in India.",
+          "why_it_matters": "Rising yields can push up borrowing costs and weigh on debt fund returns.",
+          "importance": 3,
+          "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+          "source": "ET Markets",
+          "published": 1798806461
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "stories": [
+        {
+          "title": "Anthropic admits it sent Claude chat titles and location data to a third party",
+          "summary": "Anthropic said it accidentally sent chat titles and location data to fraud-prevention firm Sift for over two years. It said Sift did not need all that data.",
+          "why_it_matters": "It is a reminder that AI chat data can travel further than users expect.",
+          "importance": 3,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge AI",
+          "published": 1798822607
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-02",
+  "generated_at": 1798875830,
+  "items_scanned": 136,
+  "failed_sources": [
+    "Indian Express - India",
+    "PrasadTechInTelugu",
+    "DayTraderInTelugu",
+    "Dhruv Rathee",
+    "CA Rachana Ranade",
+    "Fireship",
+    "ByteByteGo"
+  ]
+}
